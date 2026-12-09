@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", function () {
         {
           title: "Technical Lead - Data Engineering",
           dates: "Mar 2026 – Present",
-          description: "Lead the design of healthcare compliance pipelines and work across teams to make license and provider data easier to maintain and audit."
+          description: "Lead healthcare compliance pipeline design and shape retry rules that help credentialing workflows recover from failures without restarting."
         },
         {
           title: "Senior Data Engineer",

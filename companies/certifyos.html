@@ -127,6 +127,36 @@
       </thead>
       <tbody>
         <tr>
+          <td>CAQH &amp; NPDB Retry Reliability</td>
+          <td>Technical Lead &amp; Reviewer</td>
+          <td>Shaped retry rules and reviewed safeguards for the production rollout. The service resumes from the failed step, skips unrecoverable failures, and avoids duplicate retries.</td>
+        </tr>
+        <tr>
+          <td>CAQH &amp; NPDB Tenant Routing</td>
+          <td>Engineer</td>
+          <td>Corrected tenant routing in production CAQH and NPDB ingestion, restoring existing-provider match checks during master data upserts.</td>
+        </tr>
+        <tr>
+          <td>Nurse License Attribution</td>
+          <td>Designer &amp; Engineer</td>
+          <td>Built BigQuery matching and a daily Airflow recovery workflow that use nursing-board IDs to recover missing provider matches across files and states while excluding ambiguous matches.</td>
+        </tr>
+        <tr>
+          <td>State License Ingestion Quality</td>
+          <td>Engineer</td>
+          <td>Traced a silent ingestion failure that dropped all 3,599 records in one file and shipped fixes that surface unmapped license types and keep controlled-substance registrations out of state-license exports.</td>
+        </tr>
+        <tr>
+          <td>DEA &amp; ABMS Credentialing Data</td>
+          <td>Engineer</td>
+          <td>Mapped 10 DEA registrant fields into production practitioner records and preserved names and degree details supplied by the American Board of Medical Specialties.</td>
+        </tr>
+        <tr>
+          <td>OFAC Data Privacy</td>
+          <td>Engineer</td>
+          <td>Shipped a sanctions ingestion change that removes Social Security numbers and raw payloads containing them before records reach downstream credentialing systems.</td>
+        </tr>
+        <tr>
           <td>CB1.5 Pipeline – Sanctions & License Ingestion</td>
           <td>Lead Engineer & Architect</td>
           <td>Migrated 500+ manually handled license files into a job-config-based GCP pipeline using Cloud Composer and BigQuery.</td>

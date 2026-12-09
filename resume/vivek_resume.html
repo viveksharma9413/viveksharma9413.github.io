@@ -128,9 +128,19 @@
     <div class="job">
       <div class="job-head">
         <span class="role"><span class="company">CertifyOS</span> — Tech Lead - Data Engineering</span>
-        <span class="meta">Sep 2024 – Present · Remote (Bengaluru)</span>
+        <span class="meta">Mar 2026 – Present · Remote (Bengaluru)</span>
+      </div>
+      <div class="job-head">
+        <span class="role">Senior Data Engineer</span>
+        <span class="meta">Sep 2024 – Feb 2026</span>
       </div>
       <ul>
+        <li><b>CAQH &amp; NPDB Retry Reliability:</b> Shaped retry rules and reviewed safeguards for the production rollout, including resuming at the failed step and skipping unrecoverable failures.</li>
+        <li><b>CAQH &amp; NPDB Tenant Routing:</b> Corrected tenant routing in production CAQH and NPDB ingestion, restoring existing-provider match checks during master data upserts.</li>
+        <li><b>Nurse License Attribution:</b> Built BigQuery matching and a daily Airflow recovery workflow that use nursing-board IDs to recover missing provider matches across files and states while excluding ambiguous matches.</li>
+        <li><b>State License Ingestion Quality:</b> Traced a silent ingestion failure that dropped all 3,599 records in one file and shipped fixes that surface unmapped license types and keep controlled-substance registrations out of state-license exports.</li>
+        <li><b>DEA &amp; ABMS Credentialing Data:</b> Mapped 10 DEA registrant fields into production practitioner records and preserved names and degree details supplied by the American Board of Medical Specialties.</li>
+        <li><b>OFAC Data Privacy:</b> Shipped a sanctions ingestion change that removes Social Security numbers and raw payloads containing them before records reach downstream credentialing systems.</li>
         <li><b>CB1.5 Ingestion Pipeline:</b> Consolidated 500+ state license formats into a config-driven pipeline. Used Cloud Composer to orchestrate GCS ingestion, BigQuery transformations, and API-ready outputs, eliminating manual file handling.</li>
         <li><b>SCD Type 2 Utility:</b> Built a reusable BigQuery SQL framework for historical tracking in sanctions datasets using hash comparisons and timestamps.</li>
         <li><b>NPPES to DAL Transformation:</b> Reworked record-by-record Python mapping into BigQuery SQL, producing nested API payloads across 300+ column mappings.</li>

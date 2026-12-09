@@ -24,7 +24,9 @@ To transition formally into an **Engineering Manager** or **Principal Data Archi
 
 ## CertifyOS
 
-**Tech Lead - Data Engineering** | Sep 2024 – Present | Bengaluru, India (Remote)
+**Tech Lead - Data Engineering** | Mar 2026 – Present | Bengaluru, India (Remote)
+
+**Senior Data Engineer** | Sep 2024 – Feb 2026
 
 ### Team & Leadership Involvement
 
@@ -38,6 +40,12 @@ To transition formally into an **Engineering Manager** or **Principal Data Archi
 
 | Project | Role | Description |
 | ----- | ----- | ----- |
+| **CAQH & NPDB Retry Reliability** | Technical Lead & Reviewer | Shaped retry rules and reviewed safeguards for the production rollout. The service resumes from the failed step, skips unrecoverable failures, and avoids duplicate retries. |
+| **CAQH & NPDB Tenant Routing** | Engineer | Corrected tenant routing in production CAQH and NPDB ingestion, restoring existing-provider match checks during master data upserts. |
+| **Nurse License Attribution** | Designer & Engineer | Built BigQuery matching and a daily Airflow recovery workflow that use nursing-board IDs to recover missing provider matches across files and states while excluding ambiguous matches. |
+| **State License Ingestion Quality** | Engineer | Traced a silent ingestion failure that dropped all 3,599 records in one file and shipped fixes that surface unmapped license types and keep controlled-substance registrations out of state-license exports. |
+| **DEA & ABMS Credentialing Data** | Engineer | Mapped 10 DEA registrant fields into production practitioner records and preserved names and degree details supplied by the American Board of Medical Specialties. |
+| **OFAC Data Privacy** | Engineer | Shipped a sanctions ingestion change that removes Social Security numbers and raw payloads containing them before records reach downstream credentialing systems. |
 | **CB1.5 Pipeline – Sanctions & License Ingestion** | Lead Engineer & Architect | Designed and led CertifyOS’s largest ingestion system, migrating 500+ manually processed license file types into a unified, job-config-driven pipeline using Cloud Composer and BigQuery. Achieved full automation of monthly state license refreshes, previously handled via separate scripts per file. |
 | **SCD Type 2 Utility** | Designer & Developer | Built a reusable SQL framework for Slowly Changing Dimensions (Type 2\) using hash-based change tracking. Applied across sanctions datasets lacking primary keys, ensuring accurate historical tracking and auditability with isCurrent, startDate, and endDate logic. |
 | **NPPES to DAL Transformation** | Architect & Engineer | Developed a fully parity-matched transformation layer in BigQuery SQL to convert flat nppes\_raw tables into nested DAL-ready practitioner payloads for API ingestion. Coordinated with Platform team to validate schemas, manage chunked ingestion, and support 300+ column mappings. |
