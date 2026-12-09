@@ -10,9 +10,16 @@ Tech Lead – Data Engineering with 10 years of experience building data platfor
 
 ## Core Skills
 
-- **Leadership:** Incident response, architecture reviews, roadmap ownership, release governance and mentoring
-- **Data platforms:** GCP, AWS, BigQuery, Airflow, Spark, Databricks, Delta Lake and Kafka
-- **Engineering:** Python, SQL, CDC, SCD Type 2, entity attribution, API integration and CI/CD
+- **Leadership:** Incident response, architecture reviews, roadmap ownership, release governance, sprint planning, mentoring, stakeholder communication
+- **Cloud Platforms:** GCP (BigQuery, Composer, Dataflow, GCS, Pub/Sub), AWS (EMR, Lambda, RDS, Glue, S3)
+- **Languages & Frameworks:** Python, PySpark, SQL, JavaScript, Bash, C#, Django
+- **Data Engineering Tools:** Airflow, Spark, Hive, Trino, Delta Lake, Databricks, Kafka, Kinesis, Terraform
+- **Streaming:** Kafka, Kinesis, GCP Pub/Sub, Spark Streaming, Firehose
+- **Modeling:** CDC, SCD Type 2, hash-based change tracking, audit logging, entity attribution, normalized and denormalized models
+- **Automation:** GitHub Actions, Jenkins, Docker, Slack APIs, Artifact Registry, CI/CD
+- **API & Integration:** JSON schema mapping, REST APIs, API integration, DAG Factory
+- **Visualization:** Metabase, Superset, Tableau (basic), internal dashboards
+- **AI & LLM Tools:** Claude, Codex, Cursor, Gemini for AI-assisted development
 
 ## Professional Experience
 

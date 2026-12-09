@@ -52,7 +52,7 @@ CHROME_CANDIDATES = [
 CSS = """
 @page {
   size: A4;
-  margin: 15mm 17mm 17mm;
+  margin: 15mm 15mm 15mm;
 
   @bottom-right {
     content: counter(page) " / " counter(pages);
@@ -62,7 +62,7 @@ CSS = """
 }
 
 body {
-  font: 10pt/1.42 Helvetica, Arial, sans-serif;
+  font: 9.6pt/1.36 Helvetica, Arial, sans-serif;
   color: #1f252b;
   margin: 0;
   -webkit-print-color-adjust: exact;
