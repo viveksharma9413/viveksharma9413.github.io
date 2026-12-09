@@ -1,22 +1,14 @@
-## **Vivek Sharma**
+# Vivek Sharma
 
 **Tech Lead - Data Engineering | Aspiring Data Architect | Engineering Leader**
 
-📧 \[your.email@domain.com\] | 🔗 \[LinkedIn\] | 🧠 \[GitHub / Portfolio Site\]
+Bengaluru, India | [viveksharma9413@gmail.com](mailto:viveksharma9413@gmail.com) | [LinkedIn](https://www.linkedin.com/in/viveksharma9413/)
 
----
-
-### **🔍** 
-
-### **Professional Summary**
+## Professional Summary
 
 Tech Lead - Data Engineering at **CertifyOS**, leading the design and delivery of large-scale healthcare compliance and provider attribution systems. I architect pipelines, mentor engineers, and align across cross-functional teams. With deep expertise in GCP, BigQuery, Airflow (Composer), and API integration, I’ve built reusable, automated systems that power critical workflows — from NPPES integrations to NCQA license compliance and sanctions ingestion. Now seeking to step formally into an **Engineering Manager** or **Data Architect** role where I can scale systems, people, and outcomes.
 
----
-
-### **⚙️** 
-
-### **Core Competencies**
+## Core Competencies
 
 * **Data Architecture & Modeling**: SCD Type 2, temporal tracking, config-driven ingestion  
 * **GCP Stack**: BigQuery, GCS, Pub/Sub, Cloud Composer, Dataflow  
@@ -26,11 +18,15 @@ Tech Lead - Data Engineering at **CertifyOS**, leading the design and delivery o
 * **Leadership**: Sprint planning, stakeholder communication, mentoring  
 * **Cross-Functional Collaboration**: Platform, Pipeline, Scraper, and Data Science teams
 
----
+## Career Goal
 
-### **🧠** 
+To transition formally into an **Engineering Manager** or **Principal Data Architect** role — combining deep technical vision with team leadership to build scalable, resilient data platforms that drive critical business outcomes.
 
-### **Team & Leadership Involvement**
+## CertifyOS
+
+**Tech Lead - Data Engineering** | Sep 2024 – Present | Bengaluru, India (Remote)
+
+### Team & Leadership Involvement
 
 * Present architectural designs to **Engineering Managers, Directors**, and **Chief Architects**  
 * Participate in **sprint planning**, story grooming, and defining deliverables with PMs  
@@ -38,11 +34,7 @@ Tech Lead - Data Engineering at **CertifyOS**, leading the design and delivery o
 * Mentor junior engineers and analysts on pipeline design, BigQuery modeling, and automation  
 * Drive best practices in CI/CD, schema evolution, and DAG observability
 
----
-
-### **📂** 
-
-### **Ongoing & Recent Projects**
+### Ongoing & Recent Projects
 
 | Project | Role | Description |
 | ----- | ----- | ----- |
@@ -56,59 +48,25 @@ Tech Lead - Data Engineering at **CertifyOS**, leading the design and delivery o
 | **CertifyOS API Mapping & Integration** | Technical Lead | Mapped multiple flat datasets (NPPES, sanctions, licenses) to deeply nested API schemas. Ensured complete schema validation, null handling, type coercion, and custom field logic for payload ingestion into DAL endpoints. |
 | **State Sanctions Dataflow Design (CB1.5)** | Dataflow Architect | Designed the DataFlow logic for ingesting state sanctions files using a config-driven approach with schema and transformation logic maintained in BQ config tables. Enabled scalable file parsing and publishing of standardized records into Pub/Sub for downstream CB2.0 systems. |
 
----
-
-### **📊** 
-
-### **Key Impact Metrics**
+### Key Impact Metrics
 
 | Area | Impact |
 | ----- | ----- |
-| **Provider Attribution** | ⬆ Improved from **75% to 97%** using enriched matching engine |
-| **License Refresh** | 🚀 Migrated **500+ script-based processors** to a single automated pipeline |
-| **Compliance (NCQA)** | ⏱ Ensured license data is refreshed **within 30-day SLA** |
-| **Manual Effort** | ❌ Reduced manual touchpoints to zero via config-driven pipeline design |
-| **Code Reuse** | ♻️ Delivered reusable frameworks adopted across multiple datasets and teams |
+| **Provider Attribution** | Improved from **75% to 97%** using enriched matching engine |
+| **License Refresh** | Migrated **500+ script-based processors** to a single automated pipeline |
+| **Compliance (NCQA)** | Ensured license data is refreshed **within 30-day SLA** |
+| **Manual Effort** | Reduced manual touchpoints to zero via config-driven pipeline design |
+| **Code Reuse** | Delivered reusable frameworks adopted across multiple datasets and teams |
 
----
+## 6sense
 
-### **🎓** 
+**Senior Data Engineer** | Oct 2022 – Sept 2024 | Bengaluru, India (Remote/Hybrid)
 
-### **Education**
-
-**Bachelor of Engineering (Information Technology)**
-
-*University of Pune, India – 2016*
-
----
-
-### **🎯** 
-
-### **Career Goal**
-
-To transition formally into an **Engineering Manager** or **Principal Data Architect** role — combining deep technical vision with team leadership to build scalable, resilient data platforms that drive critical business outcomes.
-
-## **🏢** 
-
-## **6sense**
-
-**Senior Data Engineer**
-
-📍 Oct 2022 – Sept 2024 | Bengaluru, India (Remote/Hybrid)
-
----
-
-### **🧩** 
-
-### **Summary**
+### Summary
 
 At 6sense, a leading AI-driven Account-Based Marketing (ABM) and Revenue Intelligence platform, I served as a Senior Data Engineer within the Big Data Platform team. I helped design and implement scalable internal tools and frameworks used across 6sense’s real-time and batch data systems — powering customer-facing insights, lead enrichment, and campaign optimization. I contributed to platform-wide initiatives supporting one of the **largest big data clusters in the industry**, with over **1 million jobs processed daily** across Spark, Trino, and Delta Lake pipelines.
 
----
-
-### **📂** 
-
-### **Key Projects**
+### Key Projects
 
 | Project | Role | Description |
 | ----- | ----- | ----- |
@@ -118,25 +76,17 @@ At 6sense, a leading AI-driven Account-Based Marketing (ABM) and Revenue Intelli
 | **Delta & Spark Batch Job Optimization** | Contributor | Improved performance of legacy Spark jobs handling TB-scale lead enrichment data. Reduced job run time and optimized partitioning and shuffle logic across multiple data domains. |
 | **Cross-Team Data Contract Ownership** | Collaborator | Worked with Product, Marketing, and Analytics teams to manage data schema consistency, ingestion failures, and format evolution — reducing downstream breakages and improving SLAs. |
 
----
-
-### **📊** 
-
-### **Key Impact Metrics**
+### Key Impact Metrics
 
 | Area | Impact |
 | ----- | ----- |
-| **Platform Efficiency** | ⏱ Reduced ingestion and job latency across Spark & Delta jobs by tuning partitioning and I/O |
-| **Developer Productivity** | 🚀 Enabled rapid table cloning and pipeline debugging across staging environments |
-| **Data Consistency** | 🔄 Standardized schema contract validation across cross-functional teams |
-| **Cost Optimization** | 💰 Participated in AWS S3/HDFS archival strategy to reduce storage & query costs |
-| **ETL Framework Adoption** | ⚙️ Internal tooling adopted org-wide for managing batch and CDC ingestion pipelines |
+| **Platform Efficiency** | Reduced ingestion and job latency across Spark & Delta jobs by tuning partitioning and I/O |
+| **Developer Productivity** | Enabled rapid table cloning and pipeline debugging across staging environments |
+| **Data Consistency** | Standardized schema contract validation across cross-functional teams |
+| **Cost Optimization** | Participated in AWS S3/HDFS archival strategy to reduce storage & query costs |
+| **ETL Framework Adoption** | Internal tooling adopted org-wide for managing batch and CDC ingestion pipelines |
 
----
-
-### **🧰** 
-
-### **Tech Stack**
+### Tech Stack
 
 * **Languages**: Python, PySpark, SQL  
 * **Compute & Storage**: Singlestore, Hive, Trino/Presto, Delta Lake, Spark, HDFS, S3  
@@ -145,11 +95,7 @@ At 6sense, a leading AI-driven Account-Based Marketing (ABM) and Revenue Intelli
 * **Cloud Infrastructure**: AWS (S3, Lambda, RDS, Kinesis)  
 * **Orchestration & Monitoring**: Custom internal tools, Spark schedulers
 
----
-
-### **🧠** 
-
-### **Collaboration & Responsibilities**
+### Collaboration & Responsibilities
 
 * Served as the **Lead Developer** on key internal utilities used across the Big Data team  
 * Collaborated with Staff Engineers and Platform Leads on **multi-region replication**, **CDC strategies**, and **performance benchmarking**  
@@ -157,50 +103,30 @@ At 6sense, a leading AI-driven Account-Based Marketing (ABM) and Revenue Intelli
 * Participated in monitoring and maintaining high-throughput Spark and Trino jobs that support 6sense’s ABM intelligence layers  
 * Supported platform-wide initiatives to reduce AWS resource usage and improve system resilience
 
-**🏢** 
+## InCred Financial Services Ltd
 
-## **InCred Financial Services Ltd**
+**Tech Lead – Data Engineer** | Apr 2021 – Sept 2022 | Bengaluru, India
 
-**Tech Lead – Data Engineer**
-
-📍 Apr 2021 – Sept 2022 | Bengaluru, India
-
----
-
-### **🧩** 
-
-### **Summary**
+### Summary
 
 At InCred, a digital-first lending and financial services provider, I served as the **Tech Lead for the Data Platform team**, driving the architecture and development of a robust, real-time data ecosystem that powered analytics, credit risk modeling, and reporting across the business. I owned end-to-end data platform initiatives—from ingestion to lakehouse modeling—while mentoring engineers and analysts, optimizing infrastructure, and establishing data reliability and cost efficiency as core principles.
 
----
-
-### **📂** 
-
-### **Key Project**
+### Key Project
 
 | Project | Role | Description |
 | ----- | ----- | ----- |
 | **InCred Data Platform** | Tech Lead & Platform Architect | Designed and led the development of a near real-time data platform ingesting CDC data from **MySQL, Postgres, and DynamoDB** using **AWS DMS**, **Kinesis**, and **SQS**, and transforming it in **Databricks** using **PySpark and Autoloaders**. Delivered clean, queryable Delta Lakes in S3 to power analytics, ML pipelines, and dashboards. Led cost optimization efforts that **reduced infra spend by 30%**, mentored a team of 4, and implemented monitoring, retry, and resource-tuned Databricks pools to minimize job latency. |
 
----
-
-### **📊** 
-
-### **Key Impact Metrics**
+### Key Impact Metrics
 
 | Area | Impact |
 | ----- | ----- |
-| **Infrastructure Cost** | 💰 Reduced streaming \+ ETL cost by over **30%** through optimized pipeline design |
-| **ETL Latency** | ⚡ Cut job start time and report refresh delays by **30%** with Databricks pool tuning |
-| **System Reliability** | ✅ Migrated unstable on-prem Kafka-Dynamo pipelines to **AWS-native Kinesis Firehose**, improving uptime and observability |
-| **Team Growth** | 👥 Mentored and upskilled a **team of 4+** engineers/analysts across PySpark, streaming, and data contract practices |
+| **Infrastructure Cost** | Reduced streaming \+ ETL cost by over **30%** through optimized pipeline design |
+| **ETL Latency** | Cut job start time and report refresh delays by **30%** with Databricks pool tuning |
+| **System Reliability** | Migrated unstable on-prem Kafka-Dynamo pipelines to **AWS-native Kinesis Firehose**, improving uptime and observability |
+| **Team Growth** | Mentored and upskilled a **team of 4+** engineers/analysts across PySpark, streaming, and data contract practices |
 
----
-
-### **🧰** 
-
-### **Tech Stack**
+### Tech Stack
 
 * **Languages & Processing**: Python, PySpark, Spark Streaming  
 * **Data Engineering Platforms**: Databricks (Jobs, Autoloader, MLFlow), AWS DMS  
@@ -211,11 +137,7 @@ At InCred, a digital-first lending and financial services provider, I served as 
 * **Analytics**: Presto, Metabase  
 * **ML Collaboration**: Supported feature stores in Druid; integrated with MLFlow model tracking pipelines
 
----
-
-### **🧠** 
-
-### **Leadership & Collaboration**
+### Leadership & Collaboration
 
 * Acted as **Tech Lead and Platform Owner** for the company-wide data platform  
 * Solely responsible for **architecting CDC ingestion workflows** and tuning streaming pipelines for stability and cost efficiency  
@@ -223,27 +145,15 @@ At InCred, a digital-first lending and financial services provider, I served as 
 * Enabled Risk, Analytics, and Product teams to access **reliable, fresh, and performant data**  
 * Mentored junior engineers in **streaming design patterns**, **Databricks optimization**, and **infrastructure monitoring**
 
-## **🏢** 
+## Slice
 
-## **Slice**
+**Data Engineering Lead → Data Engineer** | Nov 2019 – Apr 2021 | Bengaluru, India
 
-**Data Engineering Lead → Data Engineer**
-
-📍 Nov 2019 – Apr 2021 | Bengaluru, India
-
----
-
-### **🧩** 
-
-### **Summary**
+### Summary
 
 At Slice, a fast-scaling consumer credit and payments startup, I transitioned from an individual contributor to **Data Engineering Lead**, building the foundation of the company’s data infrastructure, warehouse, and tooling. I architected core systems like the **Data Lake**, **User Graph**, and **data propagators**, while also mentoring the growing data team and owning stakeholder relationships across risk, analytics, and product teams. My contributions helped **de-risk infra scale-up**, **enable self-serve analytics**, and **cut costs** on third-party tools by driving internal platform innovation.
 
----
-
-### **📂** 
-
-### **Key Projects**
+### Key Projects
 
 | Project | Role | Description |
 | ----- | ----- | ----- |
@@ -253,25 +163,17 @@ At Slice, a fast-scaling consumer credit and payments startup, I transitioned fr
 | **Mongo to Redshift Pipeline** | Lead Developer | Built a CDC ingestion pipeline for transactional and behavioral user data from MongoDB to Redshift. Enabled deeper analysis by the Risk team and eliminated dependency on expensive third-party tools (\~$600/month saved). |
 | **Jarvis: Slack Notification Framework** | Lead Developer | Created an internal Slack-based alerting system triggered by **SNS**, **S3 events**, and job outcomes. Widely adopted across teams for real-time ops visibility and job health monitoring. Plug-and-play for any Slack channel. |
 
----
-
-### **📊** 
-
-### **Key Impact Metrics**
+### Key Impact Metrics
 
 | Area | Impact |
 | ----- | ----- |
-| **Infrastructure Cost** | 💰 Saved \~$10,000/month by offloading MongoDB and \~$600/month from third-party tool replacement |
-| **Platform Reliability** | ✅ Improved real-time ingestion stability and freed MongoDB for API performance |
-| **Analytics Enablement** | 🚀 Empowered analysts and PMs to push/report data without engineering dependency |
-| **Fraud Risk Mitigation** | 🛡️ Enabled graph-based user linking for approval/rejection logic |
-| **Team Growth** | 👥 Built and led the data engineering team from scratch, mentoring new engineers on AWS and Spark tech stack |
+| **Infrastructure Cost** | Saved \~$10,000/month by offloading MongoDB and \~$600/month from third-party tool replacement |
+| **Platform Reliability** | Improved real-time ingestion stability and freed MongoDB for API performance |
+| **Analytics Enablement** | Empowered analysts and PMs to push/report data without engineering dependency |
+| **Fraud Risk Mitigation** | Enabled graph-based user linking for approval/rejection logic |
+| **Team Growth** | Built and led the data engineering team from scratch, mentoring new engineers on AWS and Spark tech stack |
 
----
-
-### **🧰** 
-
-### **Tech Stack**
+### Tech Stack
 
 * **Languages**: Python, PySpark  
 * **Data Infra**: AWS S3, Glue, EMR, Kinesis, Athena, Redshift, RDS, EC2, DynamoDB  
@@ -279,11 +181,7 @@ At Slice, a fast-scaling consumer credit and payments startup, I transitioned fr
 * **Eventing & Messaging**: AWS SNS, S3 Events, SQS  
 * **Alerting & Observability**: Slack APIs, Custom Slack Bot Framework (Jarvis)
 
----
-
-### **🧠** 
-
-### **Leadership & Collaboration**
+### Leadership & Collaboration
 
 * **Promoted** from IC to **Data Engineering Lead** within 12 months based on technical ownership and delivery  
 * Led a **team of 3 engineers** while working directly with analytics, product, and risk teams  
@@ -291,27 +189,15 @@ At Slice, a fast-scaling consumer credit and payments startup, I transitioned fr
 * Played a critical role in **selecting and deploying foundational data systems**, balancing cost, speed, and reliability  
 * Drove technical blogs to document internal tooling (e.g., **Jarvis**, **Data Propagator**, **User Graph**)
 
-## **🏢** 
+## Particle41 India LLP
 
-## **Particle41 India LLP**
+**Software Developer** | Nov 2016 – Oct 2019 | Pune, India
 
-**Software Developer**
-
-📍 Nov 2016 – Oct 2019 | Pune, India
-
----
-
-### **🧩** 
-
-### **Summary**
+### Summary
 
 At Particle41, my first role post-college, I progressed from an individual contributor to a **lead developer and systems architect** across multiple domains — from **big data processing and identity resolution** to **ML pipelines and full-stack applications**. I collaborated directly with international clients, including U.S.-based CTOs, to deliver production-grade solutions. My hands-on work across **AWS and GCP**, combined with **cross-functional ownership**, helped establish a strong technical foundation that continues to support my engineering leadership today.
 
----
-
-### **📂** 
-
-### **Key Projects**
+### Key Projects
 
 | Project | Role | Description |
 | ----- | ----- | ----- |
@@ -322,25 +208,17 @@ At Particle41, my first role post-college, I progressed from an individual contr
 | **MiMedia FTE (Android)** | Developer | Enhanced the user onboarding experience in the Android app using animated FTE screens, improving engagement and retention. |
 | **Online Catalog Viewer (RepSpark)** | Lead Developer | Led the development of a React \+ C\# web app to help wholesalers build interactive digital product catalogs and take B2B orders in real time. |
 
----
-
-### **📊** 
-
-### **Key Impact Metrics**
+### Key Impact Metrics
 
 | Area | Impact |
 | ----- | ----- |
-| **Data Product Scale** | ⚙️ Delivered Spark- and EMR-based pipelines that scaled with onboarding growth |
-| **Client Satisfaction** | 🤝 Worked directly with the CTO of ALC (a U.S.-based client), who credited me as *“a critical part of our success”* due to my reliability, technical depth, and leadership in onboarding and incident resolution |
-| **Team Enablement** | 👥 Trained new engineers and led delivery across multiple team transitions |
-| **System Design** | 🏗️ Progressed from developer to platform architect across multiple distributed systems |
-| **Cost Optimization** | 💡 Replaced manual workflows and third-party tooling with custom-built, efficient solutions |
+| **Data Product Scale** | Delivered Spark- and EMR-based pipelines that scaled with onboarding growth |
+| **Client Satisfaction** | Worked directly with the CTO of ALC (a U.S.-based client), who credited me as *“a critical part of our success”* due to my reliability, technical depth, and leadership in onboarding and incident resolution |
+| **Team Enablement** | Trained new engineers and led delivery across multiple team transitions |
+| **System Design** | Progressed from developer to platform architect across multiple distributed systems |
+| **Cost Optimization** | Replaced manual workflows and third-party tooling with custom-built, efficient solutions |
 
----
-
-### **🧰** 
-
-### **Tech Stack**
+### Tech Stack
 
 * **Big Data & Processing**: Apache Spark, Hive, GraphFrame, PySpark  
 * **Cloud Platforms**: AWS EMR, S3, EC2, Glue, Lambda, Athena, GCP (limited scope)  
@@ -349,11 +227,7 @@ At Particle41, my first role post-college, I progressed from an individual contr
 * **ML & Analytics**: Spark MLlib  
 * **Dev & Deployment**: Slack APIs, CI pipelines, documentation ownership
 
----
-
-### **🧠** 
-
-### **Responsibilities & Growth**
+### Responsibilities & Growth
 
 * Transitioned from graduate hire to **lead developer and system designer** within 2.5 years  
 * Mentored peers and junior engineers, particularly during team transitions and onboarding  
@@ -361,17 +235,9 @@ At Particle41, my first role post-college, I progressed from an individual contr
 * Received praise from **Rick Landsman (CTO of ALC)** for playing a crucial role in the success of mission-critical systems and for consistently leading incident resolution, daily team syncs, and onboarding  
 * Owned technical delivery across identity resolution, onboarding engines, analytics reporting, and full-stack UI projects
 
-✅ Here’s your updated **Lifelong Learning** section, now including both your certifications, publication, and early career foundation:
+## Lifelong Learning & Foundations
 
----
-
-## **🎓** 
-
-## **Lifelong Learning & Foundations**
-
-### **📜** 
-
-### **Certifications**
+### Certifications
 
 * **Introduction to Big Data** – Coursera | Oct 2019  
   [View Certificate](https://www.coursera.org/account/accomplishments/verify/7LCQPVE87TCB)  
@@ -380,28 +246,18 @@ At Particle41, my first role post-college, I progressed from an individual contr
   [View Certificate](https://www.sololearn.com/Profile/465062/)  
   *Built core skills in SQL, data querying, joins, aggregations, and schema operations.*
 
----
-
-### **📖** 
-
-### **Publications**
+### Publications
 
 * **Stock Market Forecasting Using Hybrid Methodology** – *Imperial Journal of Interdisciplinary Research (IJIR)*, May 2016  
   [Read Publication](http://www.onlinejournal.in/IJIRV2I6/005.pdf)  
   *Co-authored a research paper on forecasting stock trends using statistical and machine learning models.*
 
----
-
-### **🧪** 
-
-### **Early Career Foundation**
+### Early Career Foundation
 
 * **Project Intern – Persistent Systems, Pune** | Sept 2015 – July 2016  
   *Worked on a sponsored academic project titled “Stock Market Prediction using Technical Analysis.” Developed the system using Django, HTML, CSS, and JavaScript. Gained firsthand experience in project scoping, timelines, and real-world workplace culture.*
 
-## **🎓** 
-
-## **Education**
+## Education
 
 | Degree | Institution | Year | Grade |
 | ----- | ----- | ----- | ----- |
@@ -409,11 +265,7 @@ At Particle41, my first role post-college, I progressed from an individual contr
 | **Senior Secondary (12th)** | Kendriya Vidyalaya No. 3, 9BRD, Pune | 2010 | 82.20% |
 | **Secondary (10th)** | Kendriya Vidyalaya No. 3, 9BRD, Pune | 2008 | 91.20% |
 
----
-
-## **🏆** 
-
-## **Key Achievements & Technical Competitions**
+## Key Achievements & Technical Competitions
 
 * **ACM ICPC Amritapuri Regional Onsite Contestant** – 2014  
 * **1st Prize** – C Programming Contest (SE), Sinhgad Academy of Engineering, Pune (2013)  
@@ -428,14 +280,9 @@ At Particle41, my first role post-college, I progressed from an individual contr
 * **Runner-Up** – Chess Tournament, INNOFEST 2013, Sinhgad Academy of Engineering  
 * **U-19 Cricket Player** – Represented Kendriya Vidyalaya Sangathan, Mumbai Region (2011–12)
 
----
+## Leadership & Volunteer Experience
 
-## **🧭** 
-
-## **Leadership & Volunteer Experience**
-
-* 🧑‍💻 **HackerRank Campus Ambassador** and *Founder of Coders Club* on campus  
-* 🏛️ **Student Council Member** – 2014–15 academic year  
-* 🎤 **Head Student Coordinator** – *Freaky ‘C’oders*, TECHTONIC 2015  
-* 🧩 **Head Event Coordinator** – *Freaky ‘C’oders*, TECHTONIC 2016
-
+* **HackerRank Campus Ambassador** and *Founder of Coders Club* on campus
+* **Student Council Member** – 2014–15 academic year
+* **Head Student Coordinator** – *Freaky ‘C’oders*, TECHTONIC 2015
+* **Head Event Coordinator** – *Freaky ‘C’oders*, TECHTONIC 2016

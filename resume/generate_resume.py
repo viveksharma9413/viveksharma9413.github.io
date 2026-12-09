@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Generate resume/vivek_resume_full.pdf from the portfolio Markdown file.
+"""Generate a résumé PDF from Markdown. The default is the full portfolio.
 
 Pipeline: Markdown  ->  styled HTML  ->  PDF (via headless Google Chrome).
 
 Usage:
     python3 resume/generate_resume.py
     python3 resume/generate_resume.py --keep-html        # also keep the intermediate HTML
+    python3 resume/generate_resume.py --input resume/vivek_resume.md --output resume/vivek_resume.pdf
     CHROME_BIN="/path/to/chrome" python3 resume/generate_resume.py
 
 Requirements:
@@ -51,93 +52,88 @@ CHROME_CANDIDATES = [
 CSS = """
 @page {
   size: A4;
-  margin: 16mm 14mm;
-}
+  margin: 15mm 17mm 17mm;
 
-* { box-sizing: border-box; }
+  @bottom-right {
+    content: counter(page) " / " counter(pages);
+    color: #52616b;
+    font: 8.5pt Helvetica, Arial, sans-serif;
+  }
+}
 
 body {
-  font-family: "Segoe UI", Helvetica, Arial, sans-serif;
-  color: #1f2937;
-  font-size: 10.5pt;
-  line-height: 1.45;
+  font: 10pt/1.42 Helvetica, Arial, sans-serif;
+  color: #1f252b;
   margin: 0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
 }
 
-/* Name */
-h1:first-of-type {
-  font-size: 22pt;
-  color: #1e40af;
-  margin: 0 0 0.2rem;
-  letter-spacing: 0.3px;
-}
+h1, h2, h3, h4 { color: #243c4d; break-after: avoid; }
 
-/* Company / major section headers */
 h1 {
-  font-size: 15pt;
-  color: #1e40af;
-  border-bottom: 2px solid #1e40af;
-  padding-bottom: 0.2rem;
-  margin: 1.4rem 0 0.6rem;
-  break-after: avoid;
+  font: 700 28pt/1.1 Georgia, "Times New Roman", serif;
+  margin: 0 0 0.28rem;
 }
 
-/* Subsection headers (Summary, Key Projects, Tech Stack, ...) */
+h1 + p { margin-bottom: 0.25rem; }
+h1 + p + p { color: #52616b; margin-bottom: 1.35rem; }
+
 h2 {
-  font-size: 11.5pt;
-  color: #1e40af;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  border-bottom: 1px solid #d1d5db;
-  padding-bottom: 0.15rem;
-  margin: 1.1rem 0 0.5rem;
-  break-after: avoid;
+  border-bottom: 0.75pt solid #a9b5bd;
+  font-size: 13pt;
+  margin: 1.05rem 0 0.42rem;
+  padding-bottom: 0.16rem;
 }
 
-p { margin: 0 0 0.55rem; }
+h3 {
+  font-size: 11pt;
+  margin: 0.86rem 0 0.25rem;
+}
 
-/* Contact line directly under the name */
-h1:first-of-type + p strong,
-h1:first-of-type + p { color: #4b5563; }
+h3 + p:has(> strong:first-child) { break-after: avoid; }
 
-a { color: #1e40af; text-decoration: none; }
+h4 {
+  color: #435664;
+  font-size: 10pt;
+  margin: 0.66rem 0 0.2rem;
+}
 
-ul { margin: 0.3rem 0 0.6rem; padding-left: 1.1rem; }
-li { margin-bottom: 0.25rem; }
+p { margin: 0 0 0.48rem; orphans: 2; widows: 2; }
+a { color: #244b66; text-underline-offset: 2px; }
+
+ul { margin: 0.16rem 0 0.55rem; padding-left: 1.05rem; }
+li { margin: 0 0 0.18rem; break-inside: avoid; }
 
 table {
-  width: 100%;
   border-collapse: collapse;
-  margin: 0.4rem 0 0.8rem;
-  font-size: 9.6pt;
-  break-inside: auto;
+  width: 100%;
+  margin: 0.25rem 0 0.7rem;
+  font-size: 9.5pt;
+  line-height: 1.37;
 }
 
+thead { display: table-header-group; }
+
 th, td {
-  border: 1px solid #e2e8f0;
-  padding: 0.45rem 0.55rem;
+  border-bottom: 0.5pt solid #d6dde1;
+  padding: 0.34rem 0.48rem;
   text-align: left;
   vertical-align: top;
+  overflow-wrap: anywhere;
 }
 
 th {
-  background: #eff6ff;
-  color: #1e40af;
-  font-weight: 700;
+  background: #f0f3f5;
+  color: #243c4d;
 }
 
 tr { break-inside: avoid; }
+table:has(th:nth-child(2):last-child) th:first-child { width: 26%; }
+table:has(th:nth-child(3):last-child) th:first-child { width: 24%; }
+table:has(th:nth-child(3):last-child) th:nth-child(2) { width: 19%; }
 
-hr {
-  border: none;
-  border-top: 1px solid #e5e7eb;
-  margin: 1rem 0;
-}
-
-strong { color: #111827; }
-
-/* Keep each company block from being orphaned at the bottom of a page. */
-h1, h2 { page-break-after: avoid; }
+hr { border: 0; border-top: 0.5pt solid #d6dde1; }
 """
 
 HTML_TEMPLATE = """<!DOCTYPE html>
@@ -218,6 +214,8 @@ def main() -> None:
     if not args.input.exists():
         sys.exit(f"Input Markdown not found: {args.input}")
 
+    args.output = args.output.resolve()
+    args.output.parent.mkdir(parents=True, exist_ok=True)
     chrome = find_chrome(args.chrome)
     html = render_html(args.input)
 
@@ -235,7 +233,6 @@ def main() -> None:
         cleanup = True
 
     try:
-        args.output.parent.mkdir(parents=True, exist_ok=True)
         html_to_pdf(chrome, html_path, args.output)
         print(f"Generated {args.output}")
         if args.keep_html:
