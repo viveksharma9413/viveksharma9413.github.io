@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", function () {
         {
           title: "Tech Lead – Data Engineering",
           dates: "Mar 2026 – Present",
-          description: "Lead data integration for provider credentialing. Designed step-level retries and reviewed a rollout after which platform CAQH retries fell 71% in the first week."
+          description: "Lead data integration for provider credentialing. Designed step-level retries and reviewed a rollout after which platform CAQH roster and PDQS retries fell 71% in the first week."
         },
         {
           title: "Senior Data Engineer",
@@ -81,15 +81,6 @@ document.addEventListener("DOMContentLoaded", function () {
         description: "Built Spark pipelines for client identity onboarding and grew into leading delivery across data and application projects."
       }],
       link: "companies/particle41.html"
-    },
-    {
-      company: "HackerRank",
-      dates: "Nov 2014 – Jul 2016",
-      roles: [{
-        title: "Campus Ambassador",
-        note: "Sinhgad Academy of Engineering, Pune",
-        description: "Organized campus and intercollegiate programming contests and connected students with HackerRank challenges."
-      }]
     },
     {
       company: "Persistent Systems",

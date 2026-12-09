@@ -93,7 +93,7 @@
       <li>Set engineering standards for bulk data changes, release governance, source onboarding and operational runbooks.</li>
       <li>Own the platform roadmap and tech-debt register. Run sprint planning, backlog grooming and scoping with PMs.</li>
       <li>Built an internal data-quality and profiling platform and a license-refresh visibility tool that replaced manual checks and spreadsheets. Trained users on the tools.</li>
-      <li>Required validated attribution baselines and design reviews before experiments. Defined the curated data layer as the source of truth for keeping the lake and provider platform in sync.</li>
+      <li>Required validated attribution baselines and design reviews before experiments. Set the rule that curated tables keep the data lake and provider platform in sync.</li>
       <li>Led cross-team root-cause analysis for data-sync incidents and aligned Data Refresh, Data Integration, Platform and Product on a permanent fix.</li>
       <li>Mentored 6 engineers and 4 analysts on pipeline design, BigQuery modelling and automation, and onboarded cross-team collaborators.</li>
       <li>Present architecture to Engineering Managers, Directors and Chief Architects.</li>
@@ -132,9 +132,9 @@
           <td>Authored the step-level retry design and reviewed the production rollout. The service resumes at the failed step, classifies failures by whether they can recover and checks whether the workflow is still active.</td>
         </tr>
         <tr>
-          <td>CB1.5 Pipeline – Sanctions &amp; License Ingestion</td>
+          <td>Config-Driven License &amp; Sanctions Ingestion</td>
           <td>Lead Engineer &amp; Architect</td>
-          <td>Designed and led a config-driven ingestion system, migrating 500+ manually processed license file types into a unified, job-config-driven pipeline using Cloud Composer and BigQuery. Achieved full automation of monthly state license refreshes, previously handled via separate scripts per file.</td>
+          <td>Designed and led a config-driven ingestion system, migrating 500+ manually processed license file types into a unified, job-config-driven pipeline using Cloud Composer and BigQuery. Automated monthly state license refresh ingestion, which was previously handled by separate scripts per file.</td>
         </tr>
         <tr>
           <td>Matching Engine for Sanctions Attribution</td>
@@ -144,21 +144,21 @@
         <tr>
           <td>NCQA License Refresh Pipeline</td>
           <td>Designer</td>
-          <td>Designed an automated workflow around a rolling 30-day license refresh target and owned state-license data quality.</td>
+          <td>Designed the automated license-refresh workflow behind a rolling 30-day cadence and owned state-license data quality.</td>
         </tr>
         <tr>
           <td>CAQH/NPDB Production Stabilisation</td>
           <td>Engineering Reviewer &amp; Release Approver</td>
-          <td>Led engineering review and approved pipeline releases during the November 2026 CAQH and NPDB stabilisation. Ran pipeline status calls, clarified which failures should retry and required change tracking for merged PRs. The cross-team effort put 10 fixes into production over six days.</td>
+          <td>Reviewed and approved pipeline-side fixes during a November 2026 cross-team stabilisation; 10 fixes reached production in six days.</td>
         </tr>
         <tr>
           <td>Data Quality &amp; Profiling Platform</td>
           <td>Designer &amp; Lead</td>
-          <td>Built an internal data profiling and quality scanning platform integrated into the CB1.5 pipeline.</td>
+          <td>Built an internal data profiling and quality scanning platform integrated into the license and sanctions ingestion pipeline.</td>
         </tr>
         <tr>
           <td>License Refresh Visibility Tool</td>
-          <td>Product Owner &amp; Builder</td>
+          <td>Product Owner &amp; Tech Lead</td>
           <td>Centralised license-refresh tracking, replacing spreadsheets and manual checks, and trained users on the workflow.</td>
         </tr>
         <tr>
@@ -202,14 +202,14 @@
           <td>Built a reusable SQL framework for Slowly Changing Dimensions (Type 2) using hash-based change tracking. Applied across sanctions datasets lacking primary keys, ensuring accurate historical tracking and auditability with isCurrent, startDate, and endDate logic.</td>
         </tr>
         <tr>
-          <td>NPPES to DAL Transformation</td>
+          <td>NPPES to Provider API Transformation</td>
           <td>Architect &amp; Engineer</td>
-          <td>Developed a fully parity-matched transformation layer in BigQuery SQL to convert flat NPPES source data into nested DAL-ready practitioner payloads for API ingestion. Coordinated with Platform team to validate schemas, manage chunked ingestion, and support 300+ column mappings.</td>
+          <td>Developed a fully parity-matched transformation layer in BigQuery SQL to convert flat NPPES source data into nested practitioner payloads for the provider data API for API ingestion. Coordinated with Platform team to validate schemas, manage chunked ingestion, and support 300+ column mappings.</td>
         </tr>
         <tr>
           <td>Scraper Automation Layer DAG</td>
           <td>Builder &amp; Coordinator</td>
-          <td>Created an orchestration DAG to automate ingestion of scraper outputs into validation pipelines. Integrated with license enrichment and matching layers to support NCQA license freshness compliance. Worked closely with the Scraper team to finalize contracts and ensure reliable ingestion.</td>
+          <td>Created an orchestration DAG to automate ingestion of scraper outputs into validation pipelines. Integrated with license enrichment and matching layers to support license freshness. Worked closely with the Scraper team to finalize contracts and ensure reliable ingestion.</td>
         </tr>
         <tr>
           <td>GitHub Actions Release Pipelines</td>
@@ -219,12 +219,12 @@
         <tr>
           <td>CertifyOS API Mapping &amp; Integration</td>
           <td>Technical Lead</td>
-          <td>Mapped multiple flat datasets (NPPES, sanctions, licenses) to deeply nested API schemas. Ensured complete schema validation, null handling, type coercion, and custom field logic for payload ingestion into DAL endpoints.</td>
+          <td>Mapped multiple flat datasets (NPPES, sanctions, licenses) to deeply nested API schemas. Ensured complete schema validation, null handling, type coercion, and custom field logic for payload ingestion into the provider data API.</td>
         </tr>
         <tr>
-          <td>State Sanctions Dataflow Design (CB1.5)</td>
+          <td>State Sanctions Dataflow Design</td>
           <td>Dataflow Architect</td>
-          <td>Designed the DataFlow logic for ingesting state sanctions files using a config-driven approach with schema and transformation logic maintained in BQ config tables. Enabled scalable file parsing and publishing of standardized records into Pub/Sub for downstream CB2.0 systems.</td>
+          <td>Designed the DataFlow logic for ingesting state sanctions files using a config-driven approach with schema and transformation logic maintained in BQ config tables. Enabled scalable file parsing and publishing of standardized records into Pub/Sub for downstream credentialing systems.</td>
         </tr>
       </tbody>
     </table>
@@ -250,7 +250,7 @@
         </tr>
         <tr>
           <td>NCQA license freshness</td>
-          <td>Designed an automated workflow around a rolling 30-day license refresh target.</td>
+          <td>Designed the automated license-refresh workflow behind a rolling 30-day cadence.</td>
         </tr>
         <tr>
           <td>Manual effort</td>

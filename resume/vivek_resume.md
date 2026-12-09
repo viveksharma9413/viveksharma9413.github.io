@@ -6,7 +6,7 @@ Bengaluru, India · [viveksharma9413@gmail.com](mailto:viveksharma9413@gmail.com
 
 ## Professional Summary
 
-Tech Lead – Data Engineering with 10 years of experience building data platforms in healthcare, fintech, SaaS and AdTech. At CertifyOS I lead data integration for provider credentialing across state licenses, sanctions, NPPES, CAQH and NPDB. I own the platform’s architecture and roadmap, set engineering standards, guide pipeline incident response and mentor engineers and analysts. I’ve built and led data teams at Slice and InCred. My work improved provider attribution from 75% to 97% and replaced 500+ manual license processors with one config-driven pipeline.
+Tech Lead – Data Engineering with 10 years of experience building data platforms in healthcare, fintech, SaaS and AdTech. At CertifyOS I lead data integration for provider credentialing across state licenses, sanctions, NPPES, CAQH and NPDB. I own the platform’s architecture and roadmap, set engineering standards, guide pipeline incident response and mentor engineers and analysts. I’ve built and led data teams at Slice and InCred. I co-developed matching that improved provider attribution from 75% to 97%, and led the move from 500+ manual license processors to one config-driven pipeline.
 
 ## Core Skills
 
@@ -41,13 +41,13 @@ Lead data integration for provider credentialing across licenses, sanctions, NPP
 
 #### Selected Delivery
 
-- **Credentialing reliability:** Designed CAQH/NPDB step-level retries and reviewed rollout. In the first week, platform CAQH retries fell 71% and retry success rose from 60% to 81%.
+- **Credentialing reliability:** Designed CAQH/NPDB step-level retries and reviewed rollout. In the first week, platform CAQH roster and PDQS retries fell 71% and retry success rose from 60% to 81%.
 - **Data quality & attribution:** Fixed a silent 3,599-record ingestion failure, recovered nurse-license matches, and added DEA and ABMS data to practitioner records.
 - **Privacy by design:** Removed Social Security numbers and raw payloads containing them before sanctions data reached downstream credentialing systems.
 
 #### Key Impact Metrics
 
-Improved attribution from 75% to 97% and replaced 500+ manual license processors with one config-driven pipeline. Designed a rolling 30-day license refresh target.
+Co-developed matching that improved attribution from 75% to 97%. Led the move from 500+ manual license processors to one config-driven pipeline. Designed the automated license-refresh workflow behind a rolling 30-day cadence.
 
 #### Tech Stack
 
