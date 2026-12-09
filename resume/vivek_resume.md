@@ -6,7 +6,7 @@ Bengaluru, India · [viveksharma9413@gmail.com](mailto:viveksharma9413@gmail.com
 
 ## Professional Summary
 
-Tech Lead – Data Engineering with 10 years of experience building data platforms in healthcare, fintech, SaaS and AdTech. At CertifyOS I lead data integration for provider credentialing across state licenses, sanctions, NPPES, CAQH and NPDB. I own the platform’s architecture and roadmap, set engineering standards, guide pipeline incident response and mentor engineers and analysts. I’ve built and led data teams at Slice and InCred. I co-developed matching that improved provider attribution from 75% to 97%, and led the move from 500+ manual license processors to one config-driven pipeline.
+Tech Lead – Data Engineering with 10 years of experience building data platforms in healthcare, fintech, SaaS and AdTech. At CertifyOS I lead data integration for provider data credentialing, monitoring and management across state licenses, sanctions, NPPES, CAQH and NPDB. I own the platform’s architecture and roadmap, set engineering standards, guide pipeline incident response and mentor engineers and analysts. I’ve built and led data teams at Slice and InCred. I co-developed matching that improved provider attribution from 75% to 97%, and led the move from 500+ manual license processors to one config-driven pipeline.
 
 ## Core Skills
 
@@ -23,7 +23,7 @@ Tech Lead – Data Engineering with 10 years of experience building data platfor
 
 #### Scope
 
-Lead data integration for provider credentialing across licenses, sanctions, NPPES, CAQH, NPDB and DEA/CDS.
+Lead data integration for provider data credentialing, monitoring and management across licenses, sanctions, NPPES, CAQH, NPDB and DEA/CDS.
 
 #### Leadership & Ownership
 

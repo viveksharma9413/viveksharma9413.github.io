@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", function () {
         {
           title: "Tech Lead – Data Engineering",
           dates: "Mar 2026 – Present",
-          description: "Lead data integration for provider credentialing. Designed step-level retries and reviewed a rollout after which platform CAQH roster and PDQS retries fell 71% in the first week."
+          description: "Lead data integration for provider data credentialing, monitoring and management. Designed step-level retries and reviewed a rollout after which platform CAQH roster and PDQS retries fell 71% in the first week."
         },
         {
           title: "Senior Data Engineer",
