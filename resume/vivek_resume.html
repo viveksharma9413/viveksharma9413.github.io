@@ -84,40 +84,37 @@
   <div class="page">
     <header>
       <h1>Vivek Sharma</h1>
-      <p class="title">Senior Data Engineer · Modern Data Stack (Airflow · dbt · Airbyte · Snowflake)</p>
+      <p class="title">Senior Data Engineer | Aspiring Data Architect | Engineering Leader</p>
       <p class="contact">
         📍 Bengaluru, India &nbsp;|&nbsp;
-        📧 <a href="mailto:vivek051012@gmail.com">vivek051012@gmail.com</a> &nbsp;|&nbsp;
+        📧 <a href="mailto:viveksharma9413@gmail.com">viveksharma9413@gmail.com</a> &nbsp;|&nbsp;
         📞 <a href="tel:+919762134796">+91-9762134796</a>
       </p>
     </header>
 
     <h2>Professional Summary</h2>
     <p class="summary">
-      Data Engineering Lead with 9+ years architecting and scaling data platforms across healthcare, fintech, SaaS, and
-      AdTech. Specialist in the modern ELT stack — <b>Apache Airflow</b> for orchestration, <b>Airbyte</b> for source
-      ingestion, <b>dbt</b> for tested, version-controlled SQL transformations, and <b>Snowflake</b> (plus BigQuery and
-      Redshift) as the analytics warehouse. As Data Engineering Lead at CertifyOS, I drive healthcare
-      compliance systems including NPPES ingestion, license-freshness compliance, and sanctions matching. Seeking to
-      grow further into an Engineering Manager or Data Architect role.
+      Senior Data Engineer with 9+ years of experience building scalable data platforms across healthcare, fintech,
+      SaaS, and AdTech. I build cloud-native pipelines on GCP and AWS, orchestrate ETL with Apache Airflow, and
+      optimize batch and streaming systems. At CertifyOS, I serve as acting Data Engineering Lead for healthcare
+      compliance workflows, including NPPES ingestion, license freshness, and sanctions matching. I build reusable
+      data platforms, mentor engineers, and aim to move formally into an Engineering Manager or Data Architect role.
     </p>
 
     <h2>Core Skills</h2>
     <dl class="skills">
-      <dt>Modern Data Stack</dt>
-      <dd>Apache Airflow, dbt (models, tests, snapshots, macros), Airbyte, Snowflake</dd>
-      <dt>Warehouses</dt>
-      <dd>Snowflake, BigQuery, Amazon Redshift, Singlestore</dd>
-      <dt>Cloud</dt>
+      <dt>Cloud Platforms</dt>
       <dd>GCP (BigQuery, Composer, Dataflow, GCS, Pub/Sub), AWS (EMR, Glue, Lambda, Kinesis, RDS, S3)</dd>
-      <dt>Languages</dt>
-      <dd>Python, PySpark, SQL, Bash, JavaScript, C#</dd>
-      <dt>Processing</dt>
-      <dd>Spark, Databricks, Hive, Trino/Presto, Delta Lake, Kafka, Kinesis, Spark Streaming</dd>
+      <dt>Languages &amp; Frameworks</dt>
+      <dd>Python, PySpark, SQL, Bash, JavaScript, C#, Django</dd>
+      <dt>Data Engineering</dt>
+      <dd>Airflow, Spark, Hive, Trino, Delta Lake, Databricks, Kafka, Kinesis, Terraform</dd>
       <dt>Modeling</dt>
-      <dd>SCD Type 2, dbt staging/intermediate/mart layering, hash-based change tracking, audit logging</dd>
-      <dt>DevOps & DataOps</dt>
-      <dd>GitHub Actions, Docker, CI/CD, Artifact Registry, dbt tests in CI, data quality &amp; freshness checks</dd>
+      <dd>SCD Type 2, hash-based change tracking, audit logging, normalized and denormalized models</dd>
+      <dt>Automation</dt>
+      <dd>GitHub Actions, Jenkins, Docker, Slack APIs, Artifact Registry, CI/CD</dd>
+      <dt>API &amp; Integration</dt>
+      <dd>JSON schema mapping, REST APIs, CertifyOS DAL mapping, DAG Factory</dd>
       <dt>Leadership</dt>
       <dd>Sprint planning, mentoring, architecture design, stakeholder communication</dd>
     </dl>
@@ -126,18 +123,18 @@
 
     <div class="job">
       <div class="job-head">
-        <span class="role"><span class="company">CertifyOS</span> — Data Engineering Lead</span>
+        <span class="role"><span class="company">CertifyOS</span> — Senior Data Engineer / Acting Data Engineering Lead</span>
         <span class="meta">Sep 2024 – Present · Remote (Bengaluru)</span>
       </div>
       <ul>
-        <li><b>Snowflake Compliance Data Marts:</b> Designed <b>dbt</b> models on <b>Snowflake</b> for provider-compliance and license-freshness marts — incremental models for sanctions history, snapshots for SCD Type 2 license states, and dbt tests (not_null, unique, relationships, freshness) guaranteeing NCQA-grade data quality. Orchestrated via <b>Airflow</b> on Airbyte-loaded sources.</li>
-        <li><b>CB1.5 Ingestion Pipeline:</b> Architected a config-driven ELT system handling 500+ state license formats, orchestrated with <b>Apache Airflow (Cloud Composer)</b>, ingested via <b>Airbyte</b>, and transformed with <b>dbt models</b> — reducing manual file handling to zero.</li>
-        <li><b>NPPES → DAL Transformation:</b> Built dbt staging and mart models mapping flat NPPES tables into deeply nested DAL API payloads across 300+ column mappings.</li>
-        <li><b>Matching Engine:</b> Co-developed a fuzzy matching system for sanctions records lacking NPIs, raising provider attribution accuracy from 75% to 97%.</li>
-        <li><b>NCQA License Refresh:</b> Built Airflow DAGs for prioritization, enrichment, validation, and warehouse ingestion ensuring all licenses refresh within a 30-day SLA.</li>
-        <li>Mentored 2 engineers and 3 analysts on dbt modeling, Airbyte ingestion, and pipeline design; presented architecture to Directors and Chief Architects.</li>
+        <li><b>CB1.5 Ingestion Pipeline:</b> Consolidated 500+ state license formats into a config-driven pipeline. Used Cloud Composer to orchestrate GCS ingestion, BigQuery transformations, and API-ready outputs, eliminating manual file handling.</li>
+        <li><b>SCD Type 2 Utility:</b> Built a reusable BigQuery SQL framework for historical tracking in sanctions datasets using hash comparisons and timestamps.</li>
+        <li><b>NPPES to DAL Transformation:</b> Reworked record-by-record Python mapping into BigQuery SQL, producing nested API payloads across 300+ column mappings.</li>
+        <li><b>Matching Engine:</b> Co-developed fuzzy matching for sanctions records lacking NPIs, improving provider attribution from 75% to 97%.</li>
+        <li><b>NCQA License Refresh:</b> Built Airflow DAGs for prioritization, scraping, enrichment, validation, and BigQuery ingestion to keep license records within a 30-day refresh window.</li>
+        <li>Mentored 2 engineers and 3 analysts and presented architecture to Directors and Chief Architects.</li>
       </ul>
-      <p class="stack"><b>Stack:</b> Snowflake, dbt, Airbyte, Airflow (Cloud Composer), BigQuery, GCS, Pub/Sub, Python, SQL, GitHub Actions, Docker</p>
+      <p class="stack"><b>Stack:</b> BigQuery, GCS, Pub/Sub, Cloud Composer (Airflow), Python, SQL, GitHub Actions, Docker, REST APIs</p>
     </div>
 
     <div class="job">
@@ -146,13 +143,13 @@
         <span class="meta">Oct 2022 – Sep 2024 · Remote / Bengaluru</span>
       </div>
       <ul>
-        <li><b>dbt-on-Snowflake Analytics Layer:</b> Led the rollout of <b>Snowflake</b> as the curated analytics warehouse and built a <b>dbt</b> project of 120+ models (staging/intermediate/mart layering, incremental models, snapshots) with schema/freshness tests wired into CI — replacing brittle hand-written SQL and enabling self-serve reporting for Marketing Ops, SalesOps, and Data Science.</li>
-        <li><b>Snowflake Warehouse Design:</b> Defined multi-layer schemas, warehouse sizing, RBAC, and resource monitors — cutting query latency and controlling compute cost via auto-suspend tuning.</li>
-        <li><b>Ingestion Frameworks:</b> Built unified batch + CDC ingestion via <b>Airbyte</b> into Singlestore and Snowflake, with Trino/Hive integration and auto-scaling, feeding the dbt transformation layer.</li>
-        <li><b>Delta/Spark Optimization:</b> Tuned TB-scale Spark jobs, reducing lead-enrichment latency from 45min → 18min.</li>
-        <li>Owned internal tooling adopted across 5+ platform teams; collaborated with Staff+ engineers on multi-region ingestion benchmarking.</li>
+        <li><b>Singlestore ETL Framework:</b> Unified batch and CDC ingestion with automated DAG generation, schema validation, and archival.</li>
+        <li><b>Hive Table Cloning Utility:</b> Built tooling to clone partitioned tables into lower environments with filters, schema diffs, and rollback support.</li>
+        <li><b>Data Extractor Utility:</b> Built Spark tooling to extract data from MySQL, PostgreSQL, and Singlestore for S3 archival, with configurable partitioning and retention.</li>
+        <li><b>Delta Batch Job Optimization:</b> Tuned Spark shuffle and partitioning, cutting lead-enrichment latency from 45 to 18 minutes.</li>
+        <li>Owned three internal tools adopted across 5+ platform teams and collaborated on multi-region ingestion benchmarking.</li>
       </ul>
-      <p class="stack"><b>Stack:</b> Snowflake, dbt, Airbyte, Airflow, PySpark, Hive, Trino, Delta Lake, Singlestore, Kafka, AWS (S3, Lambda, RDS)</p>
+      <p class="stack"><b>Stack:</b> PySpark, Hive, Trino, Delta Lake, Singlestore, Kafka, Airflow, MySQL, PostgreSQL, AWS (Lambda, S3, RDS)</p>
     </div>
 
     <div class="job">
@@ -161,25 +158,25 @@
         <span class="meta">Apr 2021 – Sep 2022 · Bengaluru</span>
       </div>
       <ul>
-        <li>Architected a near real-time data platform ingesting CDC from MySQL/Postgres/DynamoDB via <b>Airbyte</b>, transforming in Databricks (PySpark, Autoloaders) with <b>dbt models</b> feeding Delta Lake and downstream <b>Snowflake</b> analytics.</li>
-        <li>Reduced infra spend by 30% via Databricks pool tuning and schedule optimization; improved job latency and refresh by 30%.</li>
-        <li>Migrated unstable on-prem Kafka-Dynamo pipelines to AWS-native Kinesis Firehose, improving uptime and observability. Mentored a 4-person team.</li>
+        <li>Built a near-real-time CDC platform using AWS DMS, Kinesis, and SQS to land MySQL, PostgreSQL, and DynamoDB data in S3. Databricks Autoloaders loaded it into Delta Lake.</li>
+        <li>Tuned Databricks pools and schedules, cutting infrastructure spend and job latency by 30%.</li>
+        <li>Improved uptime through Kinesis Firehose-to-S3 ingestion and mentored a four-person data team.</li>
       </ul>
-      <p class="stack"><b>Stack:</b> Airbyte, dbt, Snowflake, Databricks, PySpark, Delta Lake, Kinesis, SQS, S3, DynamoDB, MLFlow</p>
+      <p class="stack"><b>Stack:</b> Databricks, PySpark, Delta Lake, AWS DMS, Kinesis, SQS, S3, DynamoDB, MLflow</p>
     </div>
 
     <div class="job">
       <div class="job-head">
-        <span class="role"><span class="company">Slice</span> — Data Engineering Lead → Data Engineer</span>
+        <span class="role"><span class="company">Slice</span> — Lead Data Engineer → Data Engineer</span>
         <span class="meta">Nov 2019 – Apr 2021 · Bengaluru</span>
       </div>
       <ul>
-        <li><b>Data Lake & Warehouse:</b> Architected a PySpark → S3 → <b>Snowflake</b> system with Kinesis/Glue and <b>Airbyte</b> ingestion, offloading analytics from MongoDB and saving ~$10K/month.</li>
-        <li><b>Mongo → Snowflake Pipeline:</b> Built Airbyte CDC ingestion with <b>dbt models</b> for analytics marts, replacing third-party tooling (~$600/month saved).</li>
-        <li><b>Neptune Risk Engine:</b> Designed an AWS Neptune user graph linking risky/good users, directly informing credit underwriting.</li>
-        <li>Built and led a team of 3 engineers; created Jarvis, a Slack alerting framework adopted across product and analytics.</li>
+        <li><b>Slice Data Lake:</b> Moved analytical queries off MongoDB by building a PySpark, S3, and Redshift platform using Kinesis and Glue. Reduced infrastructure costs by $10K per month.</li>
+        <li><b>Data Propagator:</b> Built a framework for product managers to write data safely to RDS and Redshift.</li>
+        <li><b>Neptune Risk Engine:</b> Designed an AWS Neptune user graph that informed credit underwriting.</li>
+        <li>Led a team of three engineers and built Jarvis, a Slack alerting framework adopted by product and analytics teams.</li>
       </ul>
-      <p class="stack"><b>Stack:</b> Snowflake, dbt, Airbyte, AWS EMR, Glue, Kinesis, Neptune, SNS, Python, PySpark, S3, RDS, MongoDB</p>
+      <p class="stack"><b>Stack:</b> AWS EMR, Glue, Redshift, Neptune, SNS, Slack APIs, Python, PySpark, S3, RDS, MongoDB</p>
     </div>
 
     <div class="job">
@@ -189,7 +186,7 @@
       </div>
       <ul class="compact">
         <li>Built Spark + Hive identity-onboarding pipelines on AWS EMR; developed a GraphFrames-based identity graph unifying cookies, devices, and emails.</li>
-        <li>Led an MLlib ad-targeting model for Vevo and delivered ETL revenue dashboards (Python/PETL, Redshift). Praised by U.S. client CTO for leadership and reliability.</li>
+        <li>Developed an MLlib rule-based ad-targeting model for Vevo and mentored three developers during team expansion.</li>
       </ul>
       <p class="stack"><b>Stack:</b> Spark, Hive, GraphFrame, AWS EMR, Python, ReactJS, C#, PostgreSQL, Redshift</p>
     </div>
