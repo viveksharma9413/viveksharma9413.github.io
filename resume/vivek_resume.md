@@ -94,4 +94,4 @@ BigQuery, Cloud Composer (Airflow), GCS, Pub/Sub, Python, SQL, GitHub Actions an
 - **Education:** B.E. in Information Technology, University of Pune, 2016 (73.08%)
 - **Certifications:** Introduction to Big Data (Coursera, 2019) · SQL Fundamentals (SoloLearn, 2016)
 - **Recognition:** ACM ICPC Amritapuri Regional Onsite Qualifier (2014) · TCS CodeVita Global Rank #242 (2014)
-- **Publication:** [Stock Market Forecasting Using Hybrid Methodology, IJIR (2016)](http://www.onlinejournal.in/IJIRV2I6/005.pdf)
+- **Publication:** [Stock Market Forecasting Using Hybrid Methodology, IJIR Vol 2 No 6 (2016)](https://www.imperialjournals.com/index.php/IJIR/issue/view/10)

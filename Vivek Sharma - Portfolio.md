@@ -298,7 +298,7 @@ At Particle41, my first role post-college, I progressed from an individual contr
 ### Publications
 
 * **Stock Market Forecasting Using Hybrid Methodology** – *Imperial Journal of Interdisciplinary Research (IJIR)*, May 2016  
-  [Read Publication](http://www.onlinejournal.in/IJIRV2I6/005.pdf)  
+  [View in IJIR Vol 2, No 6 (2016)](https://www.imperialjournals.com/index.php/IJIR/issue/view/10)  
   *Co-authored a research paper on forecasting stock trends using statistical and machine learning models.*
 
 ### Early Career Foundation
