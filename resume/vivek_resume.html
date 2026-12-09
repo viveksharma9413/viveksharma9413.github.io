@@ -96,19 +96,23 @@
     <h2>Core Skills</h2>
     <dl class="skills">
       <dt>Leadership</dt>
-      <dd>Incident response, architecture reviews, roadmap ownership, release governance, mentoring</dd>
+      <dd>Incident response, architecture reviews, roadmap ownership, release governance, sprint planning, mentoring, stakeholder communication</dd>
       <dt>Cloud Platforms</dt>
       <dd>GCP (BigQuery, Composer, Dataflow, GCS, Pub/Sub), AWS (EMR, Lambda, RDS, Glue, S3)</dd>
       <dt>Languages &amp; Frameworks</dt>
       <dd>Python, PySpark, SQL, JavaScript, Bash, C#, Django</dd>
       <dt>Data Engineering Tools</dt>
-      <dd>Airflow, Spark, Hive, Trino, Delta Lake, Databricks, Kafka, Kinesis, Spark Streaming, Firehose, Terraform</dd>
+      <dd>Airflow, Spark, Hive, Trino, Delta Lake, Databricks, Kafka, Kinesis, Terraform</dd>
+      <dt>Streaming</dt>
+      <dd>Kafka, Kinesis, GCP Pub/Sub, Spark Streaming, Firehose</dd>
       <dt>Modeling</dt>
-      <dd>CDC, SCD Type 2, hash-based change tracking, audit logging, entity attribution, data modeling</dd>
-      <dt>Automation &amp; BI</dt>
-      <dd>GitHub Actions, Jenkins, Docker, Slack APIs, CI/CD, Metabase, Superset, Tableau (basic)</dd>
+      <dd>CDC, SCD Type 2, hash-based change tracking, audit logging, entity attribution, normalized and denormalized models</dd>
+      <dt>Automation</dt>
+      <dd>GitHub Actions, Jenkins, Docker, Slack APIs, Artifact Registry, CI/CD</dd>
       <dt>API &amp; Integration</dt>
       <dd>JSON schema mapping, REST APIs, API integration, DAG Factory</dd>
+      <dt>Visualization</dt>
+      <dd>Metabase, Superset, Tableau (basic), internal dashboards</dd>
       <dt>AI-Assisted Engineering</dt>
       <dd>Claude Code, Codex, Cursor, Gemini · agent-driven analysis and delivery · LLM/vision document extraction · human-in-the-loop review design</dd>
     </dl>
@@ -123,23 +127,32 @@
         <span class="meta">Sep 2024 – Feb 2026</span>
       </div>
       <h3>Scope</h3>
-      <p>Lead data integration for provider data credentialing, monitoring and management across licenses, sanctions, CAQH, NPDB and DEA/CDS.</p>
+      <p>Lead data integration for provider data credentialing, monitoring and management across licenses, sanctions, NPPES, CAQH, NPDB and DEA/CDS.</p>
       <h3>Leadership &amp; Ownership</h3>
       <ul>
         <li>Led engineering review for CAQH/NPDB stabilisation and approved pipeline releases. The team shipped 10 production fixes in six days.</li>
         <li>Champion AI-assisted engineering in data integration: use Claude and Codex agents for data-quality analysis, design exploration and incident debugging, and made AI-built interactive analyses a working format with Product, Data Ops and Research. Require every AI finding to be checked against source data before it drives a decision.</li>
-        <li>Authored architecture designs and technical specs for data integration, ingestion and recovery, including the DEA/CDS migration and three-stage NPDB enrollment.</li>
+        <li>Authored architecture designs and technical specs for data integration, ingestion and recovery.</li>
         <li>Set bulk data-change, release and runbook standards. Run sprint planning, backlog grooming and scoping with PMs.</li>
-        <li>Own the platform roadmap and tech debt. Built internal tools for data quality and license refresh visibility. Required validated attribution baselines before reporting gains.</li>
+        <li>Own the platform roadmap and tech debt. Built internal tools for data quality and license refresh visibility.</li>
         <li>Mentored 6 engineers and 4 analysts on pipeline design, BigQuery and automation.</li>
+        <li>Present architecture to Engineering Managers, Directors and Chief Architects.</li>
+      </ul>
+      <h3>Architecture &amp; Design Authority</h3>
+      <ul>
+        <li>Designed provider data integrations, the DEA/CDS migration and three-stage NPDB enrollment.</li>
+        <li>Defined curated-layer alignment and required validated attribution baselines before reporting gains.</li>
       </ul>
       <h3>Selected Delivery</h3>
       <ul>
         <li><b>Credentialing reliability:</b> Designed CAQH/NPDB step-level retries and reviewed rollout. In the first week, platform CAQH roster and PDQS retries fell 71% and retry success rose from 60% to 81%.</li>
         <li><b>Data quality &amp; attribution:</b> Fixed a silent 3,599-record ingestion failure, recovered nurse-license matches, and added DEA and ABMS data to practitioner records.</li>
         <li><b>Privacy by design:</b> Removed Social Security numbers and raw payloads containing them before sanctions data reached downstream credentialing systems.</li>
-        <li><b>Impact:</b> Co-developed matching that improved attribution from 75% to 97%. Led the move from 500+ manual license processors to one config-driven pipeline. Designed the automated license-refresh workflow behind a rolling 30-day cadence.</li>
       </ul>
+      <h3>Key Impact Metrics</h3>
+      <p>Co-developed matching that improved attribution from 75% to 97%. Led the move from 500+ manual license processors to one config-driven pipeline. Designed the automated license-refresh workflow behind a rolling 30-day cadence.</p>
+      <h3>Tech Stack</h3>
+      <p class="stack">BigQuery, Cloud Composer (Airflow), GCS, Pub/Sub, Python, SQL, GitHub Actions and REST APIs.</p>
     </div>
     <div class="job">
       <div class="job-head">
@@ -190,7 +203,7 @@
       <ul>
         <li>Grew from graduate hire to lead developer in under three years, leading identity, ML and full-stack delivery for U.S. and EU clients.</li>
         <li>Built Spark and Hive identity-onboarding pipelines and a GraphFrames identity graph, and led an ML ad-targeting team.</li>
-        <li>Mentored three developers; recognised by a U.S. client CTO for leadership and reliability.</li>
+        <li>Mentored three developers and earned recognition from a U.S. client CTO for leadership and reliability.</li>
       </ul>
     </div>
     <div class="job">
@@ -206,7 +219,7 @@
     <ul>
       <li><b>Education:</b> B.E. in Information Technology, University of Pune, 2016 (73.08%)</li>
       <li><b>Certifications:</b> Introduction to Big Data (Coursera, 2019) · SQL Fundamentals (SoloLearn, 2016)</li>
-      <li><b>Recognition:</b> ACM ICPC Amritapuri Regional Onsite (2014) · TCS CodeVita Global Rank #242 (2014)</li>
+      <li><b>Recognition:</b> ACM ICPC Amritapuri Regional Onsite Qualifier (2014) · TCS CodeVita Global Rank #242 (2014)</li>
       <li><b>Publication:</b> <a href="https://www.imperialjournals.com/index.php/IJIR/issue/view/10">Stock Market Forecasting Using Hybrid Methodology, IJIR Vol 2 No 6 (2016)</a></li>
     </ul>
   </div>

@@ -10,13 +10,15 @@ Tech Lead – Data Engineering with 10 years of experience building data platfor
 
 ## Core Skills
 
-- **Leadership:** Incident response, architecture reviews, roadmap ownership, release governance, mentoring
+- **Leadership:** Incident response, architecture reviews, roadmap ownership, release governance, sprint planning, mentoring, stakeholder communication
 - **Cloud Platforms:** GCP (BigQuery, Composer, Dataflow, GCS, Pub/Sub), AWS (EMR, Lambda, RDS, Glue, S3)
 - **Languages & Frameworks:** Python, PySpark, SQL, JavaScript, Bash, C#, Django
-- **Data Engineering Tools:** Airflow, Spark, Hive, Trino, Delta Lake, Databricks, Kafka, Kinesis, Spark Streaming, Firehose, Terraform
-- **Modeling:** CDC, SCD Type 2, hash-based change tracking, audit logging, entity attribution, data modeling
-- **Automation & BI:** GitHub Actions, Jenkins, Docker, Slack APIs, CI/CD, Metabase, Superset, Tableau (basic)
+- **Data Engineering Tools:** Airflow, Spark, Hive, Trino, Delta Lake, Databricks, Kafka, Kinesis, Terraform
+- **Streaming:** Kafka, Kinesis, GCP Pub/Sub, Spark Streaming, Firehose
+- **Modeling:** CDC, SCD Type 2, hash-based change tracking, audit logging, entity attribution, normalized and denormalized models
+- **Automation:** GitHub Actions, Jenkins, Docker, Slack APIs, Artifact Registry, CI/CD
 - **API & Integration:** JSON schema mapping, REST APIs, API integration, DAG Factory
+- **Visualization:** Metabase, Superset, Tableau (basic), internal dashboards
 - **AI-Assisted Engineering:** Claude Code, Codex, Cursor, Gemini · agent-driven analysis and delivery · LLM/vision document extraction · human-in-the-loop review design
 
 ## Professional Experience
@@ -28,23 +30,36 @@ Tech Lead – Data Engineering with 10 years of experience building data platfor
 
 #### Scope
 
-Lead data integration for provider data credentialing, monitoring and management across licenses, sanctions, CAQH, NPDB and DEA/CDS.
+Lead data integration for provider data credentialing, monitoring and management across licenses, sanctions, NPPES, CAQH, NPDB and DEA/CDS.
 
 #### Leadership & Ownership
 
 - Led engineering review for CAQH/NPDB stabilisation and approved pipeline releases. The team shipped 10 production fixes in six days.
 - Champion AI-assisted engineering in data integration: use Claude and Codex agents for data-quality analysis, design exploration and incident debugging, and made AI-built interactive analyses a working format with Product, Data Ops and Research. Require every AI finding to be checked against source data before it drives a decision.
-- Authored architecture designs and technical specs for data integration, ingestion and recovery, including the DEA/CDS migration and three-stage NPDB enrollment.
+- Authored architecture designs and technical specs for data integration, ingestion and recovery.
 - Set bulk data-change, release and runbook standards. Run sprint planning, backlog grooming and scoping with PMs.
-- Own the platform roadmap and tech debt. Built internal tools for data quality and license refresh visibility. Required validated attribution baselines before reporting gains.
+- Own the platform roadmap and tech debt. Built internal tools for data quality and license refresh visibility.
 - Mentored 6 engineers and 4 analysts on pipeline design, BigQuery and automation.
+- Present architecture to Engineering Managers, Directors and Chief Architects.
+
+#### Architecture & Design Authority
+
+- Designed provider data integrations, the DEA/CDS migration and three-stage NPDB enrollment.
+- Defined curated-layer alignment and required validated attribution baselines before reporting gains.
 
 #### Selected Delivery
 
 - **Credentialing reliability:** Designed CAQH/NPDB step-level retries and reviewed rollout. In the first week, platform CAQH roster and PDQS retries fell 71% and retry success rose from 60% to 81%.
 - **Data quality & attribution:** Fixed a silent 3,599-record ingestion failure, recovered nurse-license matches, and added DEA and ABMS data to practitioner records.
 - **Privacy by design:** Removed Social Security numbers and raw payloads containing them before sanctions data reached downstream credentialing systems.
-- **Impact:** Co-developed matching that improved attribution from 75% to 97%. Led the move from 500+ manual license processors to one config-driven pipeline. Designed the automated license-refresh workflow behind a rolling 30-day cadence.
+
+#### Key Impact Metrics
+
+Co-developed matching that improved attribution from 75% to 97%. Led the move from 500+ manual license processors to one config-driven pipeline. Designed the automated license-refresh workflow behind a rolling 30-day cadence.
+
+#### Tech Stack
+
+BigQuery, Cloud Composer (Airflow), GCS, Pub/Sub, Python, SQL, GitHub Actions and REST APIs.
 
 ### 6sense
 
@@ -78,7 +93,7 @@ Lead data integration for provider data credentialing, monitoring and management
 
 - Grew from graduate hire to lead developer in under three years, leading identity, ML and full-stack delivery for U.S. and EU clients.
 - Built Spark and Hive identity-onboarding pipelines and a GraphFrames identity graph, and led an ML ad-targeting team.
-- Mentored three developers; recognised by a U.S. client CTO for leadership and reliability.
+- Mentored three developers and earned recognition from a U.S. client CTO for leadership and reliability.
 
 ### Persistent Systems
 
@@ -90,5 +105,5 @@ Lead data integration for provider data credentialing, monitoring and management
 
 - **Education:** B.E. in Information Technology, University of Pune, 2016 (73.08%)
 - **Certifications:** Introduction to Big Data (Coursera, 2019) · SQL Fundamentals (SoloLearn, 2016)
-- **Recognition:** ACM ICPC Amritapuri Regional Onsite (2014) · TCS CodeVita Global Rank #242 (2014)
+- **Recognition:** ACM ICPC Amritapuri Regional Onsite Qualifier (2014) · TCS CodeVita Global Rank #242 (2014)
 - **Publication:** [Stock Market Forecasting Using Hybrid Methodology, IJIR Vol 2 No 6 (2016)](https://www.imperialjournals.com/index.php/IJIR/issue/view/10)
