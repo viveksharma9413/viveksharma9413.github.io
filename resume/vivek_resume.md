@@ -55,7 +55,7 @@ BigQuery, GCS, Pub/Sub, Cloud Composer (Airflow), Python, SQL, GitHub Actions, D
 
 #### Leadership
 
-- Mentored 2 engineers, 3 analysts; onboarded cross-team collaborators
+- Mentored 6 engineers and 4 analysts; onboarded cross-team collaborators
 - Aligned data systems with Platform, Scraper, and API Engineering teams
 - Delivered architectural designs to senior leadership including Directors & Architects
 
