@@ -1,186 +1,97 @@
 # Vivek Sharma
 
-**Tech Lead - Data Engineering | Aspiring Data Architect | Engineering Leader**
+**Tech Lead – Data Engineering · Data Platform Architecture · Engineering Leadership**
 
-Bengaluru, India | [viveksharma9413@gmail.com](mailto:viveksharma9413@gmail.com) | [LinkedIn](https://www.linkedin.com/in/viveksharma9413/)
+Bengaluru, India · [viveksharma9413@gmail.com](mailto:viveksharma9413@gmail.com) · [LinkedIn](https://www.linkedin.com/in/viveksharma9413/)
 
 ## Professional Summary
 
-A highly accomplished and forward-thinking Tech Lead - Data Engineering with 9+ years of experience in architecting, designing, and deploying scalable data platforms across healthcare, fintech, SaaS, and AdTech industries. Adept at building end-to-end pipelines using cloud-native tools on GCP and AWS, orchestrating ETL workflows using Apache Airflow, and optimizing large-scale batch and streaming systems. Passionate about data modeling, automation, schema design, and pipeline observability.
-
-I work as Tech Lead - Data Engineering at CertifyOS, driving impactful healthcare compliance systems including NPPES ingestion, license freshness compliance, and sanctions matching. I believe in building reusable, well-documented data platforms and mentoring engineers toward excellence. Seeking to formally transition into an Engineering Manager or Data Architect role.
+Tech Lead – Data Engineering with 10 years of experience building data platforms in healthcare, fintech, SaaS and AdTech. At CertifyOS I lead data integration for provider credentialing across state licenses, sanctions, NPPES, CAQH and NPDB. I own the platform’s architecture and roadmap, set engineering standards, guide pipeline incident response and mentor engineers and analysts. I’ve built and led data teams at Slice and InCred. My work improved provider attribution from 75% to 97% and replaced 500+ manual license processors with one config-driven pipeline.
 
 ## Core Skills
 
-- **Cloud Platforms:** GCP (BigQuery, Composer, Dataflow, GCS, Pub/Sub), AWS (EMR, Lambda, RDS, Glue, S3)
-- **Languages & Frameworks:** Python, PySpark, SQL, JavaScript, Bash, C#, Django
-- **Data Engineering Tools:** Airflow, Spark, Hive, Trino, Delta Lake, Databricks, Kafka, Kinesis, Terraform
-- **Modeling:** SCD Type 2, Hash-based Change Tracking, Audit Logging, Normalized/Denormalized Models
-- **Streaming:** Kafka, Kinesis, GCP Pub/Sub, Spark Streaming, Firehose
-- **Automation:** GitHub Actions, Jenkins, Docker, Slack APIs, Artifact Registry, CI/CD workflows
-- **API & Integration:** JSON schema mapping, REST APIs, CertifyOS DAL mapping, DAG Factory
-- **Visualization:** Metabase, Superset, Tableau (basic), internal dashboards
-- **Leadership & Process:** Sprint planning, mentoring, architecture design, stakeholder communication
+- **Leadership:** Incident response, architecture reviews, roadmap ownership, release governance and mentoring
+- **Data platforms:** GCP, AWS, BigQuery, Airflow, Spark, Databricks, Delta Lake and Kafka
+- **Engineering:** Python, SQL, CDC, SCD Type 2, entity attribution, API integration and CI/CD
 
 ## Professional Experience
 
 ### CertifyOS
 
-**Tech Lead - Data Engineering** | Mar 2026 – Present | Remote (Bengaluru)
-
+**Tech Lead – Data Engineering** | Mar 2026 – Present · Remote (Bengaluru)<br>
 **Senior Data Engineer** | Sep 2024 – Feb 2026
 
-#### Recent Work
+#### Scope
 
-- **CAQH & NPDB Retry Reliability:** Shaped retry rules and reviewed safeguards for the production rollout, including resuming at the failed step and skipping unrecoverable failures.
-- **CAQH & NPDB Tenant Routing:** Corrected tenant routing in production CAQH and NPDB ingestion, restoring existing-provider match checks during master data upserts.
-- **Nurse License Attribution:** Built BigQuery matching and a daily Airflow recovery workflow that use nursing-board IDs to recover missing provider matches across files and states while excluding ambiguous matches.
-- **State License Ingestion Quality:** Traced a silent ingestion failure that dropped all 3,599 records in one file and shipped fixes that surface unmapped license types and keep controlled-substance registrations out of state-license exports.
-- **DEA & ABMS Credentialing Data:** Mapped 10 DEA registrant fields into production practitioner records and preserved names and degree details supplied by the American Board of Medical Specialties.
-- **OFAC Data Privacy:** Shipped a sanctions ingestion change that removes Social Security numbers and raw payloads containing them before records reach downstream credentialing systems.
+Lead data integration for provider credentialing across licenses, sanctions, NPPES, CAQH, NPDB and DEA/CDS.
 
-#### Key Projects
+#### Leadership & Ownership
 
-- **CB1.5 Pipeline:** Consolidated 500+ manual state license processors into one configurable Airflow pipeline, automating monthly refreshes from GCS ingestion through BigQuery transforms to API-ready outputs.
-- **SCD Type 2 Utility:** Built a reusable BigQuery framework that uses hash comparisons and timestamps to maintain auditable sanctions history.
-- **NPPES to DAL Transformation:** Replaced record-by-record Python mapping with BigQuery SQL to produce nested DAL API payloads across 300+ fields.
-- **Matching Engine:** Co-developed fuzzy matching by name, address, and license for sanctions records with missing NPIs, improving attribution from 75% to 97%.
-- **NCQA License Refresh:** Automated prioritization, scraping, enrichment, validation, and ingestion with Airflow, achieving 100% license-freshness compliance within 30 days and adding daily audit logs.
-- **GitHub Actions CI/CD:** Automated package releases to Artifact Registry with semantic versioning, concurrency controls, retries, and separate staging and production workflows.
-- **CertifyOS API Mapping:** Transformed tabular data into nested DAL payloads with complex field mappings.
+- Led engineering review for CAQH/NPDB stabilisation and approved pipeline releases. The team shipped 10 production fixes in six days.
+- Authored architecture designs and technical specs for data integration, ingestion and recovery.
+- Set bulk data-change, release and runbook standards. Run sprint planning, backlog grooming and scoping with PMs.
+- Own the platform roadmap and tech debt. Built internal tools for data quality and license refresh visibility.
+- Mentored 6 engineers and 4 analysts on pipeline design, BigQuery and automation.
+- Present architecture to Engineering Managers, Directors and Chief Architects.
+
+#### Architecture & Design Authority
+
+- Designed provider data integrations, the DEA/CDS migration and three-stage NPDB enrollment.
+- Defined curated-layer alignment and required validated attribution baselines before reporting gains.
+
+#### Selected Delivery
+
+- **Credentialing reliability:** Designed CAQH/NPDB step-level retries and reviewed rollout. In the first week, platform CAQH retries fell 71% and retry success rose from 60% to 81%.
+- **Data quality & attribution:** Fixed a silent 3,599-record ingestion failure, recovered nurse-license matches, and added DEA and ABMS data to practitioner records.
+- **Privacy by design:** Removed Social Security numbers and raw payloads containing them before sanctions data reached downstream credentialing systems.
+
+#### Key Impact Metrics
+
+Improved attribution from 75% to 97% and replaced 500+ manual license processors with one config-driven pipeline. Designed a rolling 30-day license refresh target.
 
 #### Tech Stack
 
-BigQuery, GCS, Pub/Sub, Cloud Composer (Airflow), Python, SQL, GitHub Actions, Docker, JSON Schema, DAG Factory, REST API Integration
-
-#### Leadership
-
-- Mentored 6 engineers and 4 analysts; onboarded cross-team collaborators
-- Aligned data systems with Platform, Scraper, and API Engineering teams
-- Delivered architectural designs to senior leadership including Directors & Architects
+BigQuery, Cloud Composer (Airflow), GCS, Pub/Sub, Python, SQL, GitHub Actions and REST APIs.
 
 ### 6sense
 
-**Senior Data Engineer – Big Data Platform** | Oct 2022 – Sep 2024 | Remote / Bengaluru
+**Senior Data Engineer** | Oct 2022 – Sep 2024 · Pune, India (Remote)
 
-#### Key Projects
-
-- **Singlestore ETL Framework:** Unified batch and CDC ingestion into Singlestore with automated DAG generation, schema validation, and archival. Supported production, staging, and dev environments with cluster-safe locking.
-- **Hive Table Cloning Utility:** Developed tooling to clone partitioned Hive tables into lower environments with fine-grained filter controls, schema diffs, and rollback support.
-- **Data Extractor Utility:** Spark-based utility for MySQL/PostgreSQL/Singlestore extraction and S3 archival. Enabled selective partitioning, deduplication, and data retention rules.
-- **Delta Batch Job Optimization:** Rewrote and tuned Spark jobs to optimize shuffle and partition strategy. Reduced lead enrichment latency from 45min → 18min.
-- **Data Contract Collaboration:** Worked across Marketing Ops, Analytics, and Product to standardize schema contract versioning and SLAs, reducing breakages by 80%.
-
-#### Impact
-
-- Reduced Spark and Delta job latency by 40% and cut table debugging time from 2 hours to 15 minutes.
-- Established schema SLAs across 4+ teams and reduced S3/HDFS costs through archival tiering and lifecycle policies.
-
-#### Tech Stack
-
-PySpark, Hive, Trino, Delta Lake, Singlestore, Kafka, Airflow, MySQL, PostgreSQL, AWS (Lambda, S3, RDS)
-
-#### Leadership
-
-- Owned 3 internal tools adopted across 5+ platform teams
-- Collaborated with Staff+ Engineers on multi-region ingestion benchmarking
-- Supported dev onboarding with utilities and documentation
+- Owned 3 internal tools adopted by 5+ platform teams and standardised data contracts and SLAs across 4+ teams, reducing breakages by 80%.
+- Built Singlestore ETL and cut lead enrichment time from 45 to 18 minutes by tuning Spark jobs.
 
 ### InCred Financial Services
 
-**Tech Lead – Data Engineering** | Apr 2021 – Sep 2022 | Bengaluru
+**Tech Lead – Data Engineering** | May 2022 – Sep 2022 · Bengaluru<br>
+**Senior Data Engineer** | Apr 2021 – Apr 2022
 
-#### Key Projects
-
-- **CDC Platform:** Streamed data from MySQL/Postgres/DynamoDB → S3 using AWS DMS, Kinesis, and SQS. Ingested into Databricks Delta Lake via Autoloaders for near real-time analytics.
-- **Lakehouse Modeling:** Designed partitioned Delta Lake structure with retention, auditing, and versioning support. Enabled data scientists to build features using MLFlow.
-- **Databricks Optimization:** Tuned Spark clusters, job retries, alerts, and pooling to reduce runtime and SLA violations.
-
-#### Impact
-
-- Cut infrastructure spend and job latency by 30% through pool tuning and scheduling, and improved uptime with Firehose-to-S3 ingestion.
-- Mentored a four-person data team and established coding and review standards.
-
-#### Tech Stack
-
-Databricks, PySpark, Delta Lake, DMS, Kinesis, SQS, S3, DynamoDB, MLFlow, Presto, Metabase
+- Led the data platform behind credit risk and analytics, mentored a four-person team, set coding and review standards, and cut infrastructure spend by 30%.
+- Built near-real-time CDC pipelines into Databricks Delta Lake using AWS DMS, Kinesis and S3.
 
 ### Slice
 
-**Lead Data Engineer → Data Engineer** | Nov 2019 – Apr 2021 | Bengaluru
+**Data Engineering Lead** | Nov 2020 – Apr 2021 · Bengaluru<br>
+**Data Engineer** | Nov 2019 – Oct 2020
 
-#### Key Projects
-
-- **Slice Data Lake:** Migrated analytical queries off MongoDB by architecting PySpark → S3 → Redshift system using Kinesis + Glue jobs.
-- **Neptune Risk Engine:** Designed AWS Neptune-based User Graph linking users to risk/revenue traits; directly impacted credit underwriting logic.
-- **Jarvis Notification System:** Slack-based alerting framework powered by SNS and S3 triggers. Plug-and-play adoption by product & analytics teams.
-- **Data Propagator:** Created safe data push framework for PMs to write into RDS/Redshift.
-
-#### Impact
-
-- Saved $10K per month in infrastructure and $600 per month in reporting tools while enabling self-service reporting.
-- Built and led a three-person data team and used the User Graph to link risky users for fraud prevention.
-
-#### Tech Stack
-
-AWS EMR, Glue, Redshift, Neptune, SNS, Slack APIs, Python, PySpark, S3, RDS, MongoDB
+- Built and led a three-engineer data team, designed the warehouse and User Graph used in credit underwriting, and saved about $10K per month in infrastructure.
+- Built an AWS data lake with PySpark, S3 and Redshift to move analytics workloads off MongoDB.
 
 ### Particle41 India LLP
 
-**Software Developer → Data Engineer** | Nov 2016 – Oct 2019 | Pune
+**Software Developer** | Nov 2016 – Oct 2019 · Pune
 
-#### Key Projects
-
-- **Onboarding Engine:** Built Spark + Hive pipeline to process client CRM data for identity onboarding.
-- **Identity Graph:** Used GraphFrames on Spark to unify sessions, cookies, emails into user profiles.
-- **Ad ROI Model (Vevo):** Developed MLLib rule-based targeting model for Vevo ad delivery.
-- **B2B Catalog (RepSpark):** Built React + C# interface for wholesalers to place real-time orders.
-- **Mobile UX (MiMedia):** Enhanced Android onboarding with animated walkthrough screens.
-
-#### Impact
-
-- Supported 10+ enterprise clients with onboarding pipelines and consolidated multiple systems into integrated platforms.
 - Mentored three developers during team expansion and earned recognition from a U.S. client CTO for leadership and reliability.
+- Built Spark and Hive identity-onboarding pipelines and a GraphFrames-based identity graph.
 
-#### Tech Stack
+### Persistent Systems
 
-AWS EMR, Spark, Hive, GraphFrame, ReactJS, Python, Java (Android), C#, PostgreSQL, Redshift
+**Project Intern** | Sep 2015 – Jun 2016 · Pune
 
-### Persistent Systems (Intern)
+- Built a Django stock forecasting prototype for a sponsored engineering project.
 
-**Project Intern** | Sep 2015 – Jul 2016 | Pune
+## Education & Credentials
 
-- Built Django-based stock prediction app using Yahoo Finance APIs + TA indicators
-- Delivered project across timelines, managed client demos and documentation
-- **Co-authored research paper:** "Stock Market Forecasting Using Hybrid Methodology" in IJIR 2016. [Read publication](http://www.onlinejournal.in/IJIRV2I6/005.pdf)
-
-## Education
-
-| Degree | Institution | Year | Grade |
-| --- | --- | --- | --- |
-| B.E. in Information Technology | University of Pune | 2016 | 73.08% |
-| 12th (HSC) | Kendriya Vidyalaya No.3, Pune | 2011 | 82.2% |
-| 10th (SSC) | Kendriya Vidyalaya No.3, Pune | 2009 | 91.2% |
-
-## Certifications
-
-- Introduction to Big Data — Coursera (Oct 2019)
-- SQL Fundamentals — SoloLearn (May 2016)
-
-## Awards & Achievements
-
-- ACM ICPC Amritapuri Onsite Qualifier (2014)
-- Global Rank #242 – TCS CodeVita 2014
-- Facebook HackerCup & Google CodeJam Qualifier
-- Winner – C Programming @ SAE Pune (2013)
-- U19 KV Cricket Mumbai Region, Chess Runner-up (2013)
-
-## Publications
-
-- Stock Market Forecasting Using Hybrid Methodology — IJIR, May 2016. [Read paper](http://www.onlinejournal.in/IJIRV2I6/005.pdf)
-
-## Leadership & Community
-
-- HackerRank Campus Ambassador & Coder Club Founder
-- Tech Fest Head Coordinator (2015–2016)
-- Student Council Member, KV Pune (2014–2015)
+- **Education:** B.E. in Information Technology, University of Pune, 2016 (73.08%)
+- **Certifications:** Introduction to Big Data (Coursera, 2019) · SQL Fundamentals (SoloLearn, 2016)
+- **Recognition:** ACM ICPC Amritapuri Regional Onsite Qualifier (2014) · TCS CodeVita Global Rank #242 (2014)
+- **Publication:** [Stock Market Forecasting Using Hybrid Methodology, IJIR (2016)](http://www.onlinejournal.in/IJIRV2I6/005.pdf)

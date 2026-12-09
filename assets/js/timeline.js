@@ -11,9 +11,9 @@ document.addEventListener("DOMContentLoaded", function () {
       dates: "Sep 2024 – Present",
       roles: [
         {
-          title: "Technical Lead - Data Engineering",
+          title: "Tech Lead – Data Engineering",
           dates: "Mar 2026 – Present",
-          description: "Lead healthcare compliance pipeline design and shape retry rules that help credentialing workflows recover from failures without restarting."
+          description: "Lead data integration for provider credentialing. Designed step-level retries and reviewed a rollout after which platform CAQH retries fell 71% in the first week."
         },
         {
           title: "Senior Data Engineer",
@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", function () {
       dates: "Apr 2021 – Sep 2022",
       roles: [
         {
-          title: "Technical Lead - Data Engineering",
+          title: "Tech Lead – Data Engineering",
           dates: "May 2022 – Sep 2022",
           note: "Full-time · Bengaluru, Karnataka, India · Hybrid",
           description: "Led the data platform behind credit risk and analytics, mentored a four-person team, and reduced infrastructure spend by 30%."

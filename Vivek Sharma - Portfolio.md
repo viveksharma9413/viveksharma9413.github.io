@@ -1,57 +1,79 @@
 # Vivek Sharma
 
-**Tech Lead - Data Engineering | Aspiring Data Architect | Engineering Leader**
+**Tech Lead – Data Engineering · Data Platform Architecture · Engineering Leadership**
 
 Bengaluru, India | [viveksharma9413@gmail.com](mailto:viveksharma9413@gmail.com) | [LinkedIn](https://www.linkedin.com/in/viveksharma9413/)
 
 ## Professional Summary
 
-Tech Lead - Data Engineering at **CertifyOS**, leading the design and delivery of large-scale healthcare compliance and provider attribution systems. I architect pipelines, mentor engineers, and align across cross-functional teams. With deep expertise in GCP, BigQuery, Airflow (Composer), and API integration, I’ve built reusable, automated systems that power critical workflows — from NPPES integrations to NCQA license compliance and sanctions ingestion. Now seeking to step formally into an **Engineering Manager** or **Data Architect** role where I can scale systems, people, and outcomes.
+Tech Lead – Data Engineering with 10 years of experience building data platforms in healthcare, fintech, SaaS and AdTech. At CertifyOS I lead data integration for provider credentialing across state licenses, sanctions, NPPES, CAQH and NPDB. I own the platform’s architecture and roadmap, set engineering standards, guide pipeline incident response and mentor engineers and analysts. I’ve built and led data teams at Slice and InCred. My work improved provider attribution from 75% to 97% and replaced 500+ manual license processors with one config-driven pipeline.
 
 ## Core Competencies
 
-* **Data Architecture & Modeling**: SCD Type 2, temporal tracking, config-driven ingestion  
-* **GCP Stack**: BigQuery, GCS, Pub/Sub, Cloud Composer, Dataflow  
-* **Languages & Tools**: Python, SQL, Bash, GitHub Actions, Docker  
-* **API & Schema Integration**: Nested JSON mapping, CertifyOS DAL, NPPES, license payloads  
-* **ETL & Orchestration**: Airflow (Cloud Composer), Pub/Sub triggers, artifact versioning  
-* **Leadership**: Sprint planning, stakeholder communication, mentoring  
-* **Cross-Functional Collaboration**: Platform, Pipeline, Scraper, and Data Science teams
+- Leadership: engineering incident response, architecture reviews, release governance, roadmap and tech-debt ownership, mentoring
+- Data architecture: Bronze/Silver/Gold layers, SCD Type 2, config-driven ingestion and entity matching
+- GCP and tooling: BigQuery, Cloud Composer (Airflow), GCS, Pub/Sub, Dataflow, Python, SQL, GitHub Actions and Docker
+- Integration: API and schema mapping, nested JSON payloads, release automation and workflow observability
 
 ## Career Goal
 
-To transition formally into an **Engineering Manager** or **Principal Data Architect** role — combining deep technical vision with team leadership to build scalable, resilient data platforms that drive critical business outcomes.
+Grow from leading a platform to owning team outcomes, hiring and technical direction across several teams as an **Engineering Manager** or **Data Architect**.
 
 ## CertifyOS
 
-**Tech Lead - Data Engineering** | Mar 2026 – Present | Bengaluru, India (Remote)
+**Tech Lead – Data Engineering** | Mar 2026 – Present | Remote (Bengaluru)
 
 **Senior Data Engineer** | Sep 2024 – Feb 2026
 
-### Team & Leadership Involvement
+### Scope
 
-* Present architectural designs to **Engineering Managers, Directors**, and **Chief Architects**  
-* Participate in **sprint planning**, story grooming, and defining deliverables with PMs  
-* Lead technical decision-making across Data, Platform, and Scraper teams  
-* Mentor junior engineers and analysts on pipeline design, BigQuery modeling, and automation  
-* Drive best practices in CI/CD, schema evolution, and DAG observability
+Lead data integration for a cross-functional provider credentialing team. I scope work for a core group of engineers and coordinate delivery with Platform, Scraper, Research and Data Refresh teams across state licenses, sanctions, NPPES, CAQH, NPDB and DEA/CDS.
 
-### Ongoing & Recent Projects
+### Leadership & Ownership
+
+- Led engineering review and approved pipeline releases during the November 2026 CAQH and NPDB stabilisation. Ran pipeline status calls, clarified which failures should retry and required change tracking for merged PRs. The cross-team effort put 10 fixes into production over six days.
+- Authored architecture designs and technical specs for provider data integrations, license and controlled-substance ingestion, and automated recovery.
+- Set engineering standards for bulk data changes, release governance, source onboarding and operational runbooks.
+- Own the platform roadmap and tech-debt register. Run sprint planning, backlog grooming and scoping with PMs.
+- Built an internal data-quality and profiling platform and a license-refresh visibility tool that replaced manual checks and spreadsheets. Trained users on the tools.
+- Required validated attribution baselines and design reviews before experiments. Defined the curated data layer as the source of truth for keeping the lake and provider platform in sync.
+- Led cross-team root-cause analysis for data-sync incidents and aligned Data Refresh, Data Integration, Platform and Product on a permanent fix.
+- Mentored 6 engineers and 4 analysts on pipeline design, BigQuery modelling and automation, and onboarded cross-team collaborators.
+- Present architecture to Engineering Managers, Directors and Chief Architects.
+
+### Architecture & Design Authority
+
+- Defined integrations for NPPES, state licenses, licensure actions, CAQH, NPDB and on-demand scrapers.
+- Designed the DEA/CDS migration, three-stage NPDB enrollment strategy and the next-generation CAQH/NPDB retry system.
+
+#### Core Competencies
+
+- Leadership: engineering incident response, architecture reviews, release governance, roadmap and tech-debt ownership, mentoring
+- Data architecture: Bronze/Silver/Gold layers, SCD Type 2, config-driven ingestion and entity matching
+- GCP and tooling: BigQuery, Cloud Composer (Airflow), GCS, Pub/Sub, Dataflow, Python, SQL, GitHub Actions and Docker
+- Integration: API and schema mapping, nested JSON payloads, release automation and workflow observability
+
+### Selected Delivery
 
 | Project | Role | Description |
-| ----- | ----- | ----- |
-| **CAQH & NPDB Retry Reliability** | Technical Lead & Reviewer | Shaped retry rules and reviewed safeguards for the production rollout. The service resumes from the failed step, skips unrecoverable failures, and avoids duplicate retries. |
-| **CAQH & NPDB Tenant Routing** | Engineer | Corrected tenant routing in production CAQH and NPDB ingestion, restoring existing-provider match checks during master data upserts. |
-| **Nurse License Attribution** | Designer & Engineer | Built BigQuery matching and a daily Airflow recovery workflow that use nursing-board IDs to recover missing provider matches across files and states while excluding ambiguous matches. |
-| **State License Ingestion Quality** | Engineer | Traced a silent ingestion failure that dropped all 3,599 records in one file and shipped fixes that surface unmapped license types and keep controlled-substance registrations out of state-license exports. |
-| **DEA & ABMS Credentialing Data** | Engineer | Mapped 10 DEA registrant fields into production practitioner records and preserved names and degree details supplied by the American Board of Medical Specialties. |
-| **OFAC Data Privacy** | Engineer | Shipped a sanctions ingestion change that removes Social Security numbers and raw payloads containing them before records reach downstream credentialing systems. |
-| **CB1.5 Pipeline – Sanctions & License Ingestion** | Lead Engineer & Architect | Designed and led CertifyOS’s largest ingestion system, migrating 500+ manually processed license file types into a unified, job-config-driven pipeline using Cloud Composer and BigQuery. Achieved full automation of monthly state license refreshes, previously handled via separate scripts per file. |
-| **SCD Type 2 Utility** | Designer & Developer | Built a reusable SQL framework for Slowly Changing Dimensions (Type 2\) using hash-based change tracking. Applied across sanctions datasets lacking primary keys, ensuring accurate historical tracking and auditability with isCurrent, startDate, and endDate logic. |
-| **NPPES to DAL Transformation** | Architect & Engineer | Developed a fully parity-matched transformation layer in BigQuery SQL to convert flat nppes\_raw tables into nested DAL-ready practitioner payloads for API ingestion. Coordinated with Platform team to validate schemas, manage chunked ingestion, and support 300+ column mappings. |
+| --- | --- | --- |
+| **CAQH & NPDB Retry Reliability** | Technical Lead & Reviewer | Authored the step-level retry design and reviewed the production rollout. The service resumes at the failed step, classifies failures by whether they can recover and checks whether the workflow is still active. |
+| **CB1.5 Pipeline – Sanctions & License Ingestion** | Lead Engineer & Architect | Designed and led a config-driven ingestion system, migrating 500+ manually processed license file types into a unified, job-config-driven pipeline using Cloud Composer and BigQuery. Achieved full automation of monthly state license refreshes, previously handled via separate scripts per file. |
 | **Matching Engine for Sanctions Attribution** | Co-designer | Co-developed a fuzzy matching engine to attribute provider sanctions to practitioners using name, address, and license matching. Critical for linking records lacking NPIs, improving attribution rate from 75% to 97%. |
+| **NCQA License Refresh Pipeline** | Designer | Designed an automated workflow around a rolling 30-day license refresh target and owned state-license data quality. |
+| **CAQH/NPDB Production Stabilisation** | Engineering Reviewer & Release Approver | Led engineering review and approved pipeline releases during the November 2026 CAQH and NPDB stabilisation. Ran pipeline status calls, clarified which failures should retry and required change tracking for merged PRs. The cross-team effort put 10 fixes into production over six days. |
+| **Data Quality & Profiling Platform** | Designer & Lead | Built an internal data profiling and quality scanning platform integrated into the CB1.5 pipeline. |
+| **License Refresh Visibility Tool** | Product Owner & Builder | Centralised license-refresh tracking, replacing spreadsheets and manual checks, and trained users on the workflow. |
+| **NPPES Full-Record Ingestion** | Author (tech spec) | Specified how to extend ingestion to practice locations, endpoints and deactivations. |
+| **Three-Stage NPDB Enrollment Strategy** | Architect | Designed staged NPDB enrollment and documented how the stages fit together. |
+| **CAQH & NPDB Tenant Routing** | Implementing Engineer | Corrected tenant routing in production CAQH and NPDB ingestion, restoring existing-provider match checks during master data upserts. |
+| **Nurse License Attribution** | Designer & Engineer | Built BigQuery matching and a daily Airflow recovery workflow that use nursing-board IDs to recover missing provider matches across files and states while excluding ambiguous matches. |
+| **State License Ingestion Quality** | Implementing Engineer | Traced a silent ingestion failure that dropped all 3,599 records in one file and shipped fixes that surface unmapped license types and keep controlled-substance registrations out of state-license exports. |
+| **DEA & ABMS Credentialing Data** | Implementing Engineer | Mapped 10 DEA registrant fields into production practitioner records and preserved names and degree details supplied by the American Board of Medical Specialties. |
+| **OFAC Data Privacy** | Implementing Engineer | Shipped a sanctions ingestion change that removes Social Security numbers and raw payloads containing them before records reach downstream credentialing systems. |
+| **SCD Type 2 Utility** | Designer & Developer | Built a reusable SQL framework for Slowly Changing Dimensions (Type 2\) using hash-based change tracking. Applied across sanctions datasets lacking primary keys, ensuring accurate historical tracking and auditability with isCurrent, startDate, and endDate logic. |
+| **NPPES to DAL Transformation** | Architect & Engineer | Developed a fully parity-matched transformation layer in BigQuery SQL to convert flat NPPES source data into nested DAL-ready practitioner payloads for API ingestion. Coordinated with Platform team to validate schemas, manage chunked ingestion, and support 300+ column mappings. |
 | **Scraper Automation Layer DAG** | Builder & Coordinator | Created an orchestration DAG to automate ingestion of scraper outputs into validation pipelines. Integrated with license enrichment and matching layers to support NCQA license freshness compliance. Worked closely with the Scraper team to finalize contracts and ensure reliable ingestion. |
-| **NCQA License Refresh Pipeline** | Designer | Enabled compliance by designing a system that ensures all licenses are refreshed within 30 days, powered by the scraper automation layer. Tracked freshness across license types and ensured seamless updates into internal compliance systems. |
 | **GitHub Actions Release Pipelines** | DevOps Contributor | Implemented CI/CD workflows for Python package deployment to Google Artifact Registry with retry logic, version bumping, and concurrency controls. Segregated staging (release/stage-\*) and production (release/main) workflows with semantic versioning and selective rebuilds. |
 | **CertifyOS API Mapping & Integration** | Technical Lead | Mapped multiple flat datasets (NPPES, sanctions, licenses) to deeply nested API schemas. Ensured complete schema validation, null handling, type coercion, and custom field logic for payload ingestion into DAL endpoints. |
 | **State Sanctions Dataflow Design (CB1.5)** | Dataflow Architect | Designed the DataFlow logic for ingesting state sanctions files using a config-driven approach with schema and transformation logic maintained in BQ config tables. Enabled scalable file parsing and publishing of standardized records into Pub/Sub for downstream CB2.0 systems. |
@@ -59,20 +81,28 @@ To transition formally into an **Engineering Manager** or **Principal Data Archi
 ### Key Impact Metrics
 
 | Area | Impact |
-| ----- | ----- |
-| **Provider Attribution** | Improved from **75% to 97%** using enriched matching engine |
-| **License Refresh** | Migrated **500+ script-based processors** to a single automated pipeline |
-| **Compliance (NCQA)** | Ensured license data is refreshed **within 30-day SLA** |
-| **Manual Effort** | Reduced manual touchpoints to zero via config-driven pipeline design |
-| **Code Reuse** | Delivered reusable frameworks adopted across multiple datasets and teams |
+| --- | --- |
+| Provider attribution | Improved from 75% to 97%. |
+| License refresh | Replaced 500+ script-based processors with one config-driven pipeline. |
+| NCQA license freshness | Designed an automated workflow around a rolling 30-day license refresh target. |
+| Manual effort | Eliminated per-file manual scripts for monthly license refreshes. |
+| Code reuse | Extended config-driven ingestion across credentialing sources and built reusable SCD Type 2 history tracking for sanctions and Medicare opt-out data. |
+| CAQH platform retry outcomes | Platform CAQH roster and PDQS retries fell 71%, from about 1,890 to 540 per day, in the first week. Retry success rose from 60% to 81%. |
+| Team scope | Scoped work for a core group of engineers and mentored 6 engineers and 4 analysts. |
+
+### Tech Stack
+
+BigQuery, GCS, Pub/Sub, Cloud Composer (Airflow), Dataflow, Python, SQL, GitHub Actions, Docker and REST APIs.
 
 ## 6sense
 
-**Senior Data Engineer** | Oct 2022 – Sept 2024 | Bengaluru, India (Remote/Hybrid)
+**Senior Data Engineer** | Oct 2022 – Sep 2024 | Pune, India (Remote)
 
 ### Summary
 
-At 6sense, a leading AI-driven Account-Based Marketing (ABM) and Revenue Intelligence platform, I served as a Senior Data Engineer within the Big Data Platform team. I helped design and implement scalable internal tools and frameworks used across 6sense’s real-time and batch data systems — powering customer-facing insights, lead enrichment, and campaign optimization. I contributed to platform-wide initiatives supporting one of the **largest big data clusters in the industry**, with over **1 million jobs processed daily** across Spark, Trino, and Delta Lake pipelines.
+Owned 3 internal tools adopted by 5+ platform teams and standardised data contracts and SLAs across 4+ teams, reducing breakages by 80%.
+
+At 6sense, a leading AI-driven Account-Based Marketing (ABM) and Revenue Intelligence platform, I served as a Senior Data Engineer within the Big Data Platform team. I designed and implemented scalable internal tools and frameworks used across 6sense’s real-time and batch data systems — powering customer-facing insights, lead enrichment, and campaign optimization. I contributed to platform-wide initiatives supporting a large data platform, with over **1 million jobs processed daily** across Spark, Trino, and Delta Lake pipelines.
 
 ### Key Projects
 
@@ -91,8 +121,8 @@ At 6sense, a leading AI-driven Account-Based Marketing (ABM) and Revenue Intelli
 | **Platform Efficiency** | Reduced ingestion and job latency across Spark & Delta jobs by tuning partitioning and I/O |
 | **Developer Productivity** | Enabled rapid table cloning and pipeline debugging across staging environments |
 | **Data Consistency** | Standardized schema contract validation across cross-functional teams |
-| **Cost Optimization** | Participated in AWS S3/HDFS archival strategy to reduce storage & query costs |
-| **ETL Framework Adoption** | Internal tooling adopted org-wide for managing batch and CDC ingestion pipelines |
+| **Cost Optimization** | Supported AWS S3/HDFS archival strategy to reduce storage & query costs |
+| **ETL Framework Adoption** | Internal tooling adopted across multiple teams for batch and CDC ingestion |
 
 ### Tech Stack
 
@@ -108,14 +138,18 @@ At 6sense, a leading AI-driven Account-Based Marketing (ABM) and Revenue Intelli
 * Served as the **Lead Developer** on key internal utilities used across the Big Data team  
 * Collaborated with Staff Engineers and Platform Leads on **multi-region replication**, **CDC strategies**, and **performance benchmarking**  
 * Worked cross-functionally with **Marketing Ops, SalesOps, and Data Science** to meet SLA, contract, and delivery needs  
-* Participated in monitoring and maintaining high-throughput Spark and Trino jobs that support 6sense’s ABM intelligence layers  
+* Monitored and maintained high-throughput Spark and Trino jobs that support 6sense’s ABM intelligence layers
 * Supported platform-wide initiatives to reduce AWS resource usage and improve system resilience
 
 ## InCred Financial Services Ltd
 
-**Tech Lead – Data Engineer** | Apr 2021 – Sept 2022 | Bengaluru, India
+**Tech Lead – Data Engineering** | May 2022 – Sep 2022 | Bengaluru, India
+
+**Senior Data Engineer** | Apr 2021 – Apr 2022
 
 ### Summary
+
+Led the data platform behind credit risk and analytics, mentored a four-person team, set coding and review standards, and cut infrastructure spend by 30%.
 
 At InCred, a digital-first lending and financial services provider, I served as the **Tech Lead for the Data Platform team**, driving the architecture and development of a robust, real-time data ecosystem that powered analytics, credit risk modeling, and reporting across the business. I owned end-to-end data platform initiatives—from ingestion to lakehouse modeling—while mentoring engineers and analysts, optimizing infrastructure, and establishing data reliability and cost efficiency as core principles.
 
@@ -155,9 +189,15 @@ At InCred, a digital-first lending and financial services provider, I served as 
 
 ## Slice
 
-**Data Engineering Lead → Data Engineer** | Nov 2019 – Apr 2021 | Bengaluru, India
+**Data Engineer → Data Engineering Lead** | Bengaluru, India
+
+**Data Engineering Lead** | Nov 2020 – Apr 2021
+
+**Data Engineer** | Nov 2019 – Oct 2020
 
 ### Summary
+
+Built and led a three-engineer data team, designed the warehouse and User Graph used in credit underwriting, and saved about $10K per month in infrastructure.
 
 At Slice, a fast-scaling consumer credit and payments startup, I transitioned from an individual contributor to **Data Engineering Lead**, building the foundation of the company’s data infrastructure, warehouse, and tooling. I architected core systems like the **Data Lake**, **User Graph**, and **data propagators**, while also mentoring the growing data team and owning stakeholder relationships across risk, analytics, and product teams. My contributions helped **de-risk infra scale-up**, **enable self-serve analytics**, and **cut costs** on third-party tools by driving internal platform innovation.
 
@@ -167,9 +207,9 @@ At Slice, a fast-scaling consumer credit and payments startup, I transitioned fr
 | ----- | ----- | ----- |
 | **Slice Data Lake** | Lead Developer | Architected and implemented a PySpark \+ S3-based data lake that offloaded analytical workloads from MongoDB to Delta-compatible Parquet storage on AWS. Enabled real-time ingestion using **Kinesis and Glue/EMR**, freeing MongoDB for high-throughput API workloads and reducing infra costs by \~$10K/month. |
 | **Slice User Graph** | Lead Developer | Built a graph-based analytics engine using **AWS Neptune** to identify clusters of users with shared risk/revenue traits. Powered user approval/rejection logic by analyzing links to “good” or “risky” users. Improved underwriting strategies and fraud detection accuracy. |
-| **S3 to Redshift/RDS Propagator** | Lead Developer | Developed a user-friendly tool for analysts and PMs to safely push data to **Redshift and RDS**without needing engineering intervention. Included validation, schema mapping, and write protections to avoid data corruption. |
+| **S3 to Redshift/RDS Propagator** | Lead Developer | Developed a user-friendly tool for analysts and PMs to safely push data to **Redshift and RDS** without needing engineering intervention. Included validation, schema mapping, and write protections to avoid data corruption. |
 | **Mongo to Redshift Pipeline** | Lead Developer | Built a CDC ingestion pipeline for transactional and behavioral user data from MongoDB to Redshift. Enabled deeper analysis by the Risk team and eliminated dependency on expensive third-party tools (\~$600/month saved). |
-| **Jarvis: Slack Notification Framework** | Lead Developer | Created an internal Slack-based alerting system triggered by **SNS**, **S3 events**, and job outcomes. Widely adopted across teams for real-time ops visibility and job health monitoring. Plug-and-play for any Slack channel. |
+| **Data Pipeline Alerting Framework** | Lead Developer | Created an internal Slack-based alerting system triggered by **SNS**, **S3 events**, and job outcomes. Widely adopted across teams for real-time ops visibility and job health monitoring. Plug-and-play for any Slack channel. |
 
 ### Key Impact Metrics
 
@@ -187,7 +227,7 @@ At Slice, a fast-scaling consumer credit and payments startup, I transitioned fr
 * **Data Infra**: AWS S3, Glue, EMR, Kinesis, Athena, Redshift, RDS, EC2, DynamoDB  
 * **Databases**: MongoDB, AWS Neptune  
 * **Eventing & Messaging**: AWS SNS, S3 Events, SQS  
-* **Alerting & Observability**: Slack APIs, Custom Slack Bot Framework (Jarvis)
+* **Alerting & Observability**: Slack APIs, custom pipeline alerting
 
 ### Leadership & Collaboration
 
@@ -195,7 +235,7 @@ At Slice, a fast-scaling consumer credit and payments startup, I transitioned fr
 * Led a **team of 3 engineers** while working directly with analytics, product, and risk teams  
 * Designed team processes and mentored junior members on AWS tools, infrastructure best practices, and PySpark  
 * Played a critical role in **selecting and deploying foundational data systems**, balancing cost, speed, and reliability  
-* Drove technical blogs to document internal tooling (e.g., **Jarvis**, **Data Propagator**, **User Graph**)
+* Drove technical blogs to document internal alerting, data publishing and user graph tools
 
 ## Particle41 India LLP
 
@@ -203,25 +243,27 @@ At Slice, a fast-scaling consumer credit and payments startup, I transitioned fr
 
 ### Summary
 
+Mentored three developers during team expansion and earned recognition from a U.S. client CTO for leadership and reliability.
+
 At Particle41, my first role post-college, I progressed from an individual contributor to a **lead developer and systems architect** across multiple domains — from **big data processing and identity resolution** to **ML pipelines and full-stack applications**. I collaborated directly with international clients, including U.S.-based CTOs, to deliver production-grade solutions. My hands-on work across **AWS and GCP**, combined with **cross-functional ownership**, helped establish a strong technical foundation that continues to support my engineering leadership today.
 
 ### Key Projects
 
 | Project | Role | Description |
 | ----- | ----- | ----- |
-| **Onboarding Engine (IDify)** | Lead Developer & Architect | Designed and implemented a scalable Spark-based ETL pipeline on **AWS EMR**, processing CRM data from partner clients into digital user profiles. The system included a matching engine, tag server, and reporting layer, enabling high-throughput identity onboarding and significantly enhancing online audience match rates. |
+| **Identity Onboarding Engine** | Lead Developer & Architect | Designed and implemented a scalable Spark-based ETL pipeline on **AWS EMR**, processing CRM data from partner clients into digital user profiles. The system included a matching engine, tag server, and reporting layer, enabling high-throughput identity onboarding and significantly enhancing online audience match rates. |
 | **Identity Resolution (ID Graph)** | Lead Developer & Architect | Developed a user identity graph using **GraphFrame** on Spark to connect identifiers like cookies, devices, and emails into unified user profiles. Improved downstream personalization and attribution by enhancing entity linkage. |
-| **DFP ROI Enhancements (Vevo)** | Team Lead | Led a team to build a rule-generation ML pipeline using **PySpark \+ MLLib**, improving Vevo’s ad targeting performance and on-target impression ROI. |
+| **Ad Targeting and ROI** | Team Lead | Led a team to build a rule-generation ML pipeline using **PySpark \+ MLLib**, improving a digital media client’s ad targeting performance and on-target impression ROI. |
 | **Program Management Report** | Developer | Delivered an ETL system to ingest third-party buyer reports and generate automated revenue dashboards using **Python (PETL)** and **Redshift**. Also gathered client requirements firsthand. |
-| **MiMedia FTE (Android)** | Developer | Enhanced the user onboarding experience in the Android app using animated FTE screens, improving engagement and retention. |
-| **Online Catalog Viewer (RepSpark)** | Lead Developer | Led the development of a React \+ C\# web app to help wholesalers build interactive digital product catalogs and take B2B orders in real time. |
+| **Android Onboarding** | Developer | Enhanced the user onboarding experience in the Android app using animated FTE screens, improving engagement and retention. |
+| **Wholesale Online Catalog** | Lead Developer | Led the development of a React \+ C\# web app to help wholesalers build interactive digital product catalogs and take B2B orders in real time. |
 
 ### Key Impact Metrics
 
 | Area | Impact |
 | ----- | ----- |
 | **Data Product Scale** | Delivered Spark- and EMR-based pipelines that scaled with onboarding growth |
-| **Client Satisfaction** | Worked directly with the CTO of ALC (a U.S.-based client), who credited me as *“a critical part of our success”* due to my reliability, technical depth, and leadership in onboarding and incident resolution |
+| **Client Satisfaction** | Recognised by a U.S. client CTO for reliability and leadership in onboarding and incident resolution |
 | **Team Enablement** | Trained new engineers and led delivery across multiple team transitions |
 | **System Design** | Progressed from developer to platform architect across multiple distributed systems |
 | **Cost Optimization** | Replaced manual workflows and third-party tooling with custom-built, efficient solutions |
@@ -240,7 +282,6 @@ At Particle41, my first role post-college, I progressed from an individual contr
 * Transitioned from graduate hire to **lead developer and system designer** within 2.5 years  
 * Mentored peers and junior engineers, particularly during team transitions and onboarding  
 * Directly engaged with global clients (U.S. and EU), understanding requirements and delivering production-quality solutions  
-* Received praise from **Rick Landsman (CTO of ALC)** for playing a crucial role in the success of mission-critical systems and for consistently leading incident resolution, daily team syncs, and onboarding  
 * Owned technical delivery across identity resolution, onboarding engines, analytics reporting, and full-stack UI projects
 
 ## Lifelong Learning & Foundations
@@ -262,7 +303,7 @@ At Particle41, my first role post-college, I progressed from an individual contr
 
 ### Early Career Foundation
 
-* **Project Intern – Persistent Systems, Pune** | Sept 2015 – July 2016  
+* **Project Intern – Persistent Systems, Pune** | Sep 2015 – Jun 2016<br>
   *Worked on a sponsored academic project titled “Stock Market Prediction using Technical Analysis.” Developed the system using Django, HTML, CSS, and JavaScript. Gained firsthand experience in project scoping, timelines, and real-world workplace culture.*
 
 ## Education
@@ -270,8 +311,8 @@ At Particle41, my first role post-college, I progressed from an individual contr
 | Degree | Institution | Year | Grade |
 | ----- | ----- | ----- | ----- |
 | **Bachelor of Engineering (IT)** | Pune University | July 2016 | 73.08% |
-| **Senior Secondary (12th)** | Kendriya Vidyalaya No. 3, 9BRD, Pune | 2010 | 82.20% |
-| **Secondary (10th)** | Kendriya Vidyalaya No. 3, 9BRD, Pune | 2008 | 91.20% |
+| **Senior Secondary (12th)** | Kendriya Vidyalaya No. 3, 9BRD, Pune | — | 82.20% |
+| **Secondary (10th)** | Kendriya Vidyalaya No. 3, 9BRD, Pune | — | 91.20% |
 
 ## Key Achievements & Technical Competitions
 
