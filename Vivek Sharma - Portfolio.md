@@ -2,7 +2,7 @@
 
 **Tech Lead – Data Engineering · Data Platform Architecture · Engineering Leadership**
 
-Bengaluru, India | [viveksharma9413@gmail.com](mailto:viveksharma9413@gmail.com) | [LinkedIn](https://www.linkedin.com/in/viveksharma9413/)
+Bengaluru, India | [viveksharma9413@gmail.com](mailto:viveksharma9413@gmail.com) | [LinkedIn](https://www.linkedin.com/in/viveksharma9413/) | [WhatsApp +91 97621 34796](https://wa.me/919762134796)
 
 ## Professional Summary
 
