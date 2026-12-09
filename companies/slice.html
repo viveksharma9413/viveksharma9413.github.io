@@ -81,11 +81,14 @@
 
     <div class="section-divider"></div>
 
-    <h3>Professional Summary</h3>
+    <h3>Scope &amp; Role</h3>
     <p>
-      At <strong>Slice</strong>, I transitioned into a Data Engineering Lead role and built foundational data infrastructure, internal platforms, and tooling.
-      From launching the Data Lake to automating Slack alerting and graph-based risk analysis, my work enabled high-scale growth,
-      observability, and deep analytics adoption across teams.
+      Joined <strong>Slice</strong>, a fast-scaling consumer credit and payments startup, as a Data Engineer and was promoted to <strong>Data Engineering Lead</strong> within a year.
+      I built the foundation of the company’s data infrastructure, warehouse and tooling, architecting the Data Lake, the User Graph and the data propagators.
+    </p>
+    <p>
+      I led a three-engineer team, owned stakeholder relationships across risk, analytics and product, and chose and deployed the foundational data systems,
+      balancing cost, speed and reliability. The work helped de-risk the infrastructure scale-up, enable self-serve analytics and cut third-party tool costs.
     </p>
 
     <div class="section-divider"></div>
@@ -103,14 +106,14 @@
 
     <div class="section-divider"></div>
 
-    <h3>Leadership & Collaboration</h3>
+    <h3>Leadership &amp; Collaboration</h3>
     <ul>
-      <li>Built and led a three-engineer data team, designed the warehouse and User Graph used in credit underwriting, and saved about $10K per month in infrastructure.</li>
-      <li>Promoted to <strong>Data Engineering Lead</strong> in November 2020 for platform ownership and delivery</li>
-      <li>Led a <strong>team of 3 engineers</strong> while aligning with Product, Risk, and Analytics teams</li>
-      <li>Mentored junior engineers on AWS infrastructure, data lake best practices, and PySpark pipelines</li>
-      <li>Drove the selection and deployment of internal tools for alerts, user graphs and analyst data publishing</li>
-      <li>Balanced cost, performance, and developer ease in building internal data frameworks</li>
+      <li>Built and led a three-engineer data team from scratch, designed the warehouse and User Graph used in credit underwriting, and saved about $10K per month in infrastructure.</li>
+      <li>Promoted from IC to <strong>Data Engineering Lead</strong> in November 2020, within about 12 months, for platform ownership and delivery.</li>
+      <li>Worked directly with analytics, product and risk teams and owned those stakeholder relationships.</li>
+      <li>Designed team processes and mentored engineers on AWS tools, infrastructure best practices and PySpark.</li>
+      <li>Selected and deployed foundational data systems, balancing cost, speed and reliability.</li>
+      <li>Wrote technical blogs documenting the internal alerting, data publishing and User Graph tools.</li>
     </ul>
 
     <div class="section-divider"></div>
@@ -128,27 +131,27 @@
         <tr>
           <td>Slice Data Lake</td>
           <td>Lead Developer</td>
-          <td>Implemented a PySpark + S3-based Delta-compatible Data Lake offloading MongoDB. Reduced infra cost by ~$10K/month.</td>
+          <td>Architected a PySpark and S3 data lake that offloaded analytical workloads from MongoDB to Delta-compatible Parquet storage on AWS, with real-time ingestion via Kinesis and Glue/EMR. Freed MongoDB for high-throughput API workloads and cut infrastructure cost by about $10K a month.</td>
         </tr>
         <tr>
           <td>Slice User Graph</td>
           <td>Lead Developer</td>
-          <td>Built AWS Neptune-based graph for linking risky/good users. Enabled fraud detection and approval decisions.</td>
+          <td>Built a graph analytics engine on AWS Neptune to find clusters of users with shared risk and revenue traits. It supported approval and rejection logic by linking applicants to known good or risky users, improving underwriting and fraud detection.</td>
         </tr>
         <tr>
           <td>S3 to Redshift/RDS Propagator</td>
           <td>Lead Developer</td>
-          <td>Developed a safe, analyst-friendly tool to push data into Redshift/RDS with validation and schema mapping.</td>
+          <td>Built a tool that let analysts and PMs push data to Redshift and RDS without engineering help, with validation, schema mapping and write protections against data corruption.</td>
         </tr>
         <tr>
           <td>Mongo to Redshift Pipeline</td>
           <td>Lead Developer</td>
-          <td>Enabled deep behavioral and risk analytics by ingesting transactional MongoDB data into Redshift.</td>
+          <td>Built a CDC ingestion pipeline for transactional and behavioral data from MongoDB to Redshift for the Risk team. Replaced an expensive third-party tool, saving about $600 a month.</td>
         </tr>
         <tr>
           <td>Data Pipeline Alerting Framework</td>
           <td>Lead Developer</td>
-          <td>Internal Slack bot framework to notify teams via SNS, S3 events, and job outputs. Plug-and-play for all teams.</td>
+          <td>Built a Slack-based alerting system triggered by SNS, S3 events and job outcomes. Teams adopted it widely for real-time job health and operational visibility, and it works with any Slack channel.</td>
         </tr>
       </tbody>
     </table>
@@ -169,6 +172,17 @@
       </tbody>
     </table>
 
+  
+    <div class="section-divider"></div>
+    <h3>Tech Stack</h3>
+    <div>
+      <span class="pill">Python, PySpark</span>
+      <span class="pill">AWS S3, Glue, EMR, Kinesis, Athena</span>
+      <span class="pill">Redshift, RDS, EC2, DynamoDB</span>
+      <span class="pill">MongoDB, AWS Neptune</span>
+      <span class="pill">SNS, S3 events, SQS</span>
+      <span class="pill">Slack APIs, custom pipeline alerting</span>
+    </div>
   </div>
 </body>
 </html>

@@ -80,10 +80,14 @@
 
     <div class="section-divider"></div>
 
-    <h3>Professional Summary</h3>
+    <h3>Scope &amp; Role</h3>
     <p>
-      At <strong>InCred</strong>, I served as the <strong>Tech Lead for the Data Platform team</strong>, owning architecture and delivery of a real-time data ecosystem
-      that supported analytics, risk modeling, and product metrics. I built pipelines, led cost optimization, and mentored the team.
+      Tech Lead for the <strong>Data Platform</strong> team at InCred, a digital-first lending and financial services provider. I drove the architecture and development of a near real-time data ecosystem
+      behind analytics, credit risk modeling and reporting, owning initiatives end to end from ingestion to lakehouse modeling.
+      As a Senior Data Engineer before that, I built the pipelines that streamed changes from operational databases into Delta Lake.
+    </p>
+    <p>
+      I mentored engineers and analysts, set coding and review standards, and made data reliability and cost efficiency core principles of the platform.
     </p>
 
     <div class="section-divider"></div>
@@ -101,14 +105,14 @@
 
     <div class="section-divider"></div>
 
-    <h3>Leadership & Collaboration</h3>
+    <h3>Leadership &amp; Collaboration</h3>
     <ul>
-      <li>Led the data platform behind credit risk and analytics, mentored a four-person team, set coding and review standards, and cut infrastructure spend by 30%.</li>
-      <li>Acted as <strong>Tech Lead and Platform Owner</strong> for the end-to-end data platform</li>
-      <li>Built and monitored real-time CDC ingestion workflows using AWS-native tooling</li>
-      <li>Mentored a team of 4 engineers/analysts in Spark, streaming, and pipeline reliability</li>
-      <li>Collaborated with ML teams to power feature stores using fresh, high-frequency data</li>
-      <li>Worked with stakeholders across Risk, Analytics, and Product for critical reporting</li>
+      <li>Tech Lead and Platform Owner for the company-wide data platform, leading a four-person team and setting coding and review standards.</li>
+      <li>Solely responsible for architecting CDC ingestion workflows and tuning streaming pipelines for stability and cost.</li>
+      <li>Partnered with ML teams on feature stores and high-frequency data availability for model training.</li>
+      <li>Enabled Risk, Analytics and Product teams with reliable, fresh and performant data.</li>
+      <li>Mentored engineers and analysts in streaming design patterns, PySpark, Databricks optimization and infrastructure monitoring.</li>
+      <li>Cut infrastructure spend by 30% and added monitoring, retry logic and resource-tuned Databricks pools.</li>
     </ul>
 
     <div class="section-divider"></div>
@@ -125,8 +129,8 @@
       <tbody>
         <tr>
           <td>InCred Data Platform</td>
-          <td>Tech Lead & Platform Architect</td>
-          <td>Built a real-time data lake ingestion system using DMS, Kinesis, and Databricks to power Delta Lake on S3. Enabled analytics, dashboards, and ML readiness while reducing infra costs by 30%.</td>
+          <td>Tech Lead &amp; Platform Architect</td>
+          <td>Designed and led a near real-time data platform ingesting CDC data from MySQL, Postgres and DynamoDB using AWS DMS, Kinesis and SQS, and transforming it in Databricks with PySpark and Autoloaders. Delivered clean, queryable Delta Lakes in S3 for analytics, ML pipelines and dashboards, with monitoring, retry and tuned Databricks pools.</td>
         </tr>
       </tbody>
     </table>
@@ -141,11 +145,23 @@
       <tbody>
         <tr><td>Infrastructure Cost</td><td>💰 Reduced overall streaming + ETL cost by <strong>30%</strong></td></tr>
         <tr><td>ETL Latency</td><td>⚡ Improved job start time and refresh lag by <strong>30%</strong></td></tr>
-        <tr><td>System Reliability</td><td>✅ Migrated fragile on-prem stack to resilient AWS-native Kinesis Firehose</td></tr>
-        <tr><td>Team Development</td><td>👥 Mentored and trained <strong>4+ engineers/analysts</strong> on platform ownership</td></tr>
+        <tr><td>System Reliability</td><td>✅ Migrated unstable on-prem Kafka-Dynamo pipelines to AWS-native Kinesis Firehose, improving uptime and observability</td></tr>
+        <tr><td>Team Development</td><td>👥 Mentored and upskilled <strong>4+ engineers/analysts</strong> across PySpark, streaming and data contract practices</td></tr>
       </tbody>
     </table>
 
+  
+    <div class="section-divider"></div>
+    <h3>Tech Stack</h3>
+    <div>
+      <span class="pill">Python, PySpark, Spark Streaming</span>
+      <span class="pill">Databricks (Jobs, Autoloader, MLflow), AWS DMS</span>
+      <span class="pill">AWS Kinesis, Kafka, SQS</span>
+      <span class="pill">Delta Lake on S3, EFS</span>
+      <span class="pill">MySQL, PostgreSQL, DynamoDB</span>
+      <span class="pill">Presto, Metabase</span>
+      <span class="pill">Druid feature stores</span>
+    </div>
   </div>
 </body>
 </html>

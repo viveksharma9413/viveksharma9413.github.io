@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", function () {
         {
           title: "Tech Lead – Data Engineering",
           dates: "Mar 2026 – Present",
-          description: "Lead data integration for provider data credentialing, monitoring and management. Designed step-level retries and reviewed a rollout after which platform CAQH roster and PDQS retries fell 71% in the first week."
+          description: "Lead data integration for provider data credentialing, monitoring and management. Own the platform roadmap, engineering standards and release governance, and mentor 6 engineers and 4 analysts. Designed step-level retries and reviewed a rollout after which platform CAQH roster and PDQS retries fell 71% in the first week."
         },
         {
           title: "Senior Data Engineer",
@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", function () {
       roles: [{
         title: "Senior Data Engineer",
         note: "Full-time · Pune District, Maharashtra, India · Remote",
-        description: "Built reusable tools for the Big Data Platform and cut lead enrichment time from 45 to 18 minutes by tuning Spark jobs."
+        description: "Lead developer of internal Big Data Platform tools on a platform running over 1 million jobs a day. Owned 3 tools adopted by 5+ teams, standardised data contracts and SLAs across 4+ teams (80% fewer breakages) and cut lead enrichment time from 45 to 18 minutes by tuning Spark jobs."
       }],
       link: "companies/6sense.html"
     },
@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Tech Lead – Data Engineering",
           dates: "May 2022 – Sep 2022",
           note: "Full-time · Bengaluru, Karnataka, India · Hybrid",
-          description: "Led the data platform behind credit risk and analytics, mentored a four-person team, and reduced infrastructure spend by 30%."
+          description: "Tech lead and platform owner for the data platform behind credit risk and analytics. Architected CDC ingestion, mentored a four-person team, set coding and review standards, and cut infrastructure spend by 30%."
         },
         {
           title: "Senior Data Engineer",
@@ -61,7 +61,7 @@ document.addEventListener("DOMContentLoaded", function () {
           title: "Data Engineering Lead",
           dates: "Nov 2020 – Apr 2021",
           note: "Full-time · Bengaluru, Karnataka, India",
-          description: "Built the data team from scratch and designed the warehouse and User Graph, helping inform credit underwriting decisions."
+          description: "Promoted to lead within about a year. Built and led a three-engineer data team, owned stakeholder relationships across risk, analytics and product, and designed the warehouse and User Graph that informed credit underwriting. Saved about $10K a month in infrastructure."
         },
         {
           title: "Data Engineer",
@@ -78,7 +78,7 @@ document.addEventListener("DOMContentLoaded", function () {
       roles: [{
         title: "Software Developer",
         note: "Pune/Pimpri-Chinchwad Area",
-        description: "Built Spark pipelines for client identity onboarding and grew into leading delivery across data and application projects."
+        description: "Grew from graduate hire to lead developer and architect in under three years. Built Spark identity onboarding and ID graph pipelines, led an ad-targeting ML team and mentored three developers; recognised by a U.S. client CTO for leadership and reliability."
       }],
       link: "companies/particle41.html"
     },
