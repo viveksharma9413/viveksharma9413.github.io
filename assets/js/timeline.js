@@ -8,9 +8,9 @@ document.addEventListener("DOMContentLoaded", function () {
     {
       company: "CertifyOS",
       date: "Sep 2024 – Present",
-      title: "Senior Data Engineer / Lead",
+      title: "Tech Lead - Data Engineering",
       // description:
-      //   "Led the CB1.5 pipeline — a config-driven data ingestion system handling 500+ file variations. Developed a fuzzy Matching Engine to improve attribution accuracy to 97%. Implemented NCQA License Refresh automation and served as de facto Data Engineering Lead.",
+      //   "Led the CB1.5 pipeline — a config-driven data ingestion system handling 500+ file variations. Developed a fuzzy Matching Engine to improve attribution accuracy to 97%. Implemented NCQA License Refresh automation.",
       type: "type1",
       icon: "💼",
       link: "companies/certifyos.html"

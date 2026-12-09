@@ -1,6 +1,6 @@
 ## **Vivek Sharma**
 
-**Senior Data Engineer | Aspiring Data Architect | Engineering Leader**
+**Tech Lead - Data Engineering | Aspiring Data Architect | Engineering Leader**
 
 📧 \[your.email@domain.com\] | 🔗 \[LinkedIn\] | 🧠 \[GitHub / Portfolio Site\]
 
@@ -10,7 +10,7 @@
 
 ### **Professional Summary**
 
-Senior Data Engineer at **CertifyOS**, leading the design and delivery of large-scale healthcare compliance and provider attribution systems. Though not yet titled, I actively function as a **Data Engineering Lead**, architecting pipelines, mentoring engineers, and aligning across cross-functional teams. With deep expertise in GCP, BigQuery, Airflow (Composer), and API integration, I’ve built reusable, automated systems that power critical workflows — from NPPES integrations to NCQA license compliance and sanctions ingestion. Now seeking to step formally into an **Engineering Manager** or **Data Architect** role where I can scale systems, people, and outcomes.
+Tech Lead - Data Engineering at **CertifyOS**, leading the design and delivery of large-scale healthcare compliance and provider attribution systems. I architect pipelines, mentor engineers, and align across cross-functional teams. With deep expertise in GCP, BigQuery, Airflow (Composer), and API integration, I’ve built reusable, automated systems that power critical workflows — from NPPES integrations to NCQA license compliance and sanctions ingestion. Now seeking to step formally into an **Engineering Manager** or **Data Architect** role where I can scale systems, people, and outcomes.
 
 ---
 
