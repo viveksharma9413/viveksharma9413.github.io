@@ -6,7 +6,7 @@ Bengaluru, India | [viveksharma9413@gmail.com](mailto:viveksharma9413@gmail.com)
 
 ## Professional Summary
 
-Tech Lead – Data Engineering with 10 years of experience building data platforms in healthcare, fintech, SaaS and AdTech. At CertifyOS I lead data integration for provider data credentialing, monitoring and management across state licenses, sanctions, NPPES, CAQH and NPDB. I own the platform’s architecture and roadmap, set engineering standards, guide pipeline incident response and mentor engineers and analysts. I’ve built and led data teams at Slice and InCred. I co-developed matching that improved provider attribution from 75% to 97%, and led the move from 500+ manual license processors to one config-driven pipeline.
+Tech Lead – Data Engineering with 10 years of experience building data platforms in healthcare, fintech, SaaS and AdTech. At CertifyOS I lead data integration for provider data credentialing, monitoring and management across state licenses, sanctions, NPPES, CAQH and NPDB. I own the platform’s architecture and roadmap, set engineering standards, guide pipeline incident response and mentor engineers and analysts. I’ve built and led data teams at Slice and InCred. I co-developed matching that improved provider attribution from 75% to 97%, and led the move from 500+ manual license processors to one config-driven pipeline. I champion AI-assisted engineering, using agents to speed up analysis, design and delivery while keeping decisions grounded in evidence.
 
 ## Core Competencies
 
@@ -14,6 +14,7 @@ Tech Lead – Data Engineering with 10 years of experience building data platfor
 - Data architecture: Bronze/Silver/Gold layers, SCD Type 2, config-driven ingestion and entity matching
 - GCP and tooling: BigQuery, Cloud Composer (Airflow), GCS, Pub/Sub, Dataflow, Python, SQL, GitHub Actions and Docker
 - Integration: API and schema mapping, nested JSON payloads, release automation and workflow observability
+- AI-assisted engineering: Claude Code, Codex, Cursor, Gemini · agent-driven analysis and delivery · LLM/vision document extraction · human-in-the-loop review design
 
 ## Career Goal
 
@@ -32,6 +33,7 @@ Lead data integration for a cross-functional team covering provider data credent
 ### Leadership & Ownership
 
 - Led engineering review and approved pipeline releases during the November 2026 CAQH and NPDB stabilisation. Ran pipeline status calls, clarified which failures should retry and required change tracking for merged PRs. The cross-team effort put 10 fixes into production over six days.
+- Champion AI-assisted engineering in data integration. I use Claude and Codex agents to analyse coverage and parity gaps across credentialing sources, explore designs for new platform components and debug production issues. I share the results as interactive analyses that Product, Data Ops and Research work from, and every AI finding is verified against source data before it drives a decision.
 - Authored architecture designs and technical specs for provider data integrations, license and controlled-substance ingestion, and automated recovery.
 - Set engineering standards for bulk data changes, release governance, source onboarding and operational runbooks.
 - Own the platform roadmap and tech-debt register. Run sprint planning, backlog grooming and scoping with PMs.
@@ -62,6 +64,8 @@ Lead data integration for a cross-functional team covering provider data credent
 | **Matching Engine for Sanctions Attribution** | Co-designer | Co-developed a fuzzy matching engine to attribute provider sanctions to practitioners using name, address, and license matching. Critical for linking records lacking NPIs, improving attribution rate from 75% to 97%. |
 | **NCQA License Refresh Pipeline** | Designer | Designed the automated license-refresh workflow behind a rolling 30-day cadence and owned state-license data quality. |
 | **CAQH/NPDB Production Stabilisation** | Engineering Reviewer & Release Approver | Reviewed and approved pipeline-side fixes during a November 2026 cross-team stabilisation; 10 fixes reached production in six days. |
+| **AI-Built Data Gap Analyses** | Lead Analyst | Used AI agents to build interactive analyses of license coverage against public and partner sources and of parity between core data systems. Shared them with Product, Data Ops and Research to target data-quality work. |
+| **Need Detection Design** | Design Lead | Used agent-assisted flow design and whiteboarding to frame a new component that tracks every missing practitioner data point until it is resolved. |
 | **Data Quality & Profiling Platform** | Designer & Lead | Built an internal data profiling and quality scanning platform integrated into the license and sanctions ingestion pipeline. |
 | **License Refresh Visibility Tool** | Product Owner & Tech Lead | Centralised license-refresh tracking, replacing spreadsheets and manual checks, and trained users on the workflow. |
 | **NPPES Full-Record Ingestion** | Author (tech spec) | Specified how to extend ingestion to practice locations, endpoints and deactivations. |
@@ -181,7 +185,7 @@ At InCred, a digital-first lending and financial services provider, I served as 
 
 ### Leadership & Collaboration
 
-* Acted as **Tech Lead and Platform Owner** for the company-wide data platform  
+* Acted as **Tech Lead and Platform Owner** for the company’s data platform  
 * Solely responsible for **architecting CDC ingestion workflows** and tuning streaming pipelines for stability and cost efficiency  
 * Partnered with ML teams to build **feature stores** and ensure high-frequency data availability for model training  
 * Enabled Risk, Analytics, and Product teams to access **reliable, fresh, and performant data**  
@@ -245,7 +249,7 @@ At Slice, a fast-scaling consumer credit and payments startup, I transitioned fr
 
 Mentored three developers during team expansion and earned recognition from a U.S. client CTO for leadership and reliability.
 
-At Particle41, my first role post-college, I progressed from an individual contributor to a **lead developer and systems architect** across multiple domains — from **big data processing and identity resolution** to **ML pipelines and full-stack applications**. I collaborated directly with international clients, including U.S.-based CTOs, to deliver production-grade solutions. My hands-on work across **AWS and GCP**, combined with **cross-functional ownership**, helped establish a strong technical foundation that continues to support my engineering leadership today.
+At Particle41, my first role post-college, I progressed from an individual contributor to a **lead developer** across multiple domains — from **big data processing and identity resolution** to **ML pipelines and full-stack applications**. I collaborated directly with international clients, including U.S.-based CTOs, to deliver production-grade solutions. My hands-on work across **AWS and GCP**, combined with **cross-functional ownership**, helped establish a strong technical foundation that continues to support my engineering leadership today.
 
 ### Key Projects
 

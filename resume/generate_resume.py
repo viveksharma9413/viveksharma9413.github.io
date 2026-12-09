@@ -62,7 +62,7 @@ CSS = """
 }
 
 body {
-  font: 9.6pt/1.36 Helvetica, Arial, sans-serif;
+  font: 9.5pt/1.36 Helvetica, Arial, sans-serif;
   color: #1f252b;
   margin: 0;
   -webkit-print-color-adjust: exact;
