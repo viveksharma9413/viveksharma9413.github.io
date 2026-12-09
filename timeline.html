@@ -24,9 +24,19 @@
   </header>
 
   <main class="container">
-    <section class="intro">
-      <div class="timeline" id="timeline"></div>
-    </section>
+    <ol class="timeline" id="timeline" role="list" aria-label="Career experience"></ol>
+    <template id="timelineEvent">
+      <li class="timeline__event">
+        <article class="timeline__card">
+          <header class="timeline__header">
+            <h2 class="timeline__company"></h2>
+            <p class="timeline__dates"></p>
+          </header>
+          <ol class="timeline__roles" role="list" aria-label="Roles, most recent first"></ol>
+          <a class="timeline__details">View experience details</a>
+        </article>
+      </li>
+    </template>
   </main>
 
   <footer>
@@ -35,14 +45,13 @@
 
   <script src="assets/js/timeline.js"></script>
 
-    <!-- Modal Overlay -->
-    <div id="companyModal" class="modal-overlay hidden">
-      <div class="modal-content">
-        <button class="close-modal">&times;</button>
-        <div id="modalBody">
-          <!-- Content dynamically inserted -->
-        </div>
-      </div>
+  <dialog id="companyModal" class="timeline-dialog" aria-label="Experience details">
+    <div class="timeline-dialog__content">
+      <form method="dialog">
+        <button class="timeline-dialog__close" aria-label="Close experience details" autofocus>×</button>
+      </form>
+      <div id="modalBody" aria-live="polite"></div>
     </div>
+  </dialog>
 </body>
 </html>
