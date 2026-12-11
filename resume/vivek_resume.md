@@ -86,7 +86,8 @@ Tech Lead with 10 years of experience building data platforms in healthcare, fin
 
 ## Education & Recognition
 
-B.E. Information Technology, University of Pune (2016) · ACM ICPC Amritapuri Regional Qualifier (2014) · TCS CodeVita Global Rank #242 (2014)
+B.E. Information Technology, University of Pune (2016) (73.08%) · ACM ICPC Amritapuri Regional Qualifier (2014) · TCS CodeVita Global Rank #242 (2014)
 
+- **School:** 12th (HSC), Kendriya Vidyalaya No.3, Pune (82.20%) · 10th (SSC), Kendriya Vidyalaya No.3, Pune (91.20%)
 - **Certifications:** Introduction to Big Data (Coursera, 2019) · SQL Fundamentals (SoloLearn, 2016)
 - **Publication:** [Stock Market Forecasting Using Hybrid Methodology, IJIR Vol 2 No 6 (2016)](https://www.imperialjournals.com/index.php/IJIR/issue/view/10)
