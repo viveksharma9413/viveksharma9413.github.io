@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", function () {
         {
           title: "Tech Lead – Data Engineering",
           dates: "Mar 2026 – Present",
-          description: "Lead data integration for provider data credentialing, monitoring and management. Own the platform roadmap, engineering standards and release governance, and mentor 6 engineers and 4 analysts. Designed step-level retries and reviewed a rollout after which platform CAQH roster and PDQS retries fell 71% in the first week. Champions AI-assisted engineering across analysis, design and debugging."
+          description: "Lead data integration for provider data credentialing, monitoring and management. Own the platform roadmap, engineering standards and release governance, and mentor 6 engineers and 4 analysts. Designed step-level retries and reviewed a rollout after which platform CAQH roster and data-fetch retries fell 71% in the first week. Champions AI-assisted engineering across analysis, design and debugging."
         },
         {
           title: "Senior Data Engineer",
@@ -78,7 +78,7 @@ document.addEventListener("DOMContentLoaded", function () {
       roles: [{
         title: "Software Developer",
         note: "Pune/Pimpri-Chinchwad Area",
-        description: "Grew from graduate hire to lead developer in under three years. Built Spark identity onboarding and ID graph pipelines, led an ad-targeting ML team and mentored three developers; recognised by a U.S. client CTO for leadership and reliability."
+        description: "Took on lead-developer responsibilities within three years. Built Spark identity onboarding and ID graph pipelines, led an ad-targeting ML team and mentored three developers; recognised by a U.S. client CTO for leadership and reliability."
       }],
       link: "companies/particle41.html"
     },

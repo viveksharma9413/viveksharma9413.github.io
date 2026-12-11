@@ -4,6 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CertifyOS - Detailed Experience | Vivek Sharma</title>
+  <meta name="description" content="Vivek Sharma, Tech Lead – Data Engineering. 10 years building data platforms in healthcare, fintech, SaaS and AdTech; data integration lead at CertifyOS." />
+  <meta property="og:title" content="CertifyOS - Detailed Experience | Vivek Sharma" />
+  <meta property="og:description" content="Data platform architecture, engineering leadership and AI-assisted engineering." />
+  <meta property="og:image" content="https://viveksharma9413.github.io/assets/images/profile.jpg" />
+  <meta property="og:url" content="https://viveksharma9413.github.io/companies/certifyos.html" />
+  <meta name="twitter:card" content="summary" />
   <link rel="stylesheet" href="../assets/css/style.css" />
   <link rel="stylesheet" href="../assets/css/timeline.css" />
   <link rel="icon" href="../assets/images/favicon.ico" />
@@ -82,6 +88,7 @@
     <div class="section-divider"></div>
 
     <h3>Scope</h3>
+    <p>CertifyOS verifies clinicians' licenses, sanctions and professional history for health plans. My team builds the pipelines that collect and match that data.</p>
     <p>Lead data integration for a cross-functional team covering provider data credentialing, monitoring and management. I scope work for a core group of engineers and coordinate delivery with Platform, Scraper, Research and Data Refresh teams across state licenses, sanctions, NPPES, CAQH, NPDB and DEA/CDS.</p>
 
     <div class="section-divider"></div>
@@ -89,7 +96,11 @@
     <h3>Leadership &amp; Ownership</h3>
     <ul>
       <li>Led engineering review and approved pipeline releases during the November 2026 CAQH and NPDB stabilisation. Ran pipeline status calls, clarified which failures should retry and required change tracking for merged PRs. The cross-team effort put 10 fixes into production over six days.</li>
-      <li>Champion AI-assisted engineering in data integration. I use Claude and Codex agents to analyse coverage and parity gaps across credentialing sources, explore designs for new platform components and debug production issues. I share the results as interactive analyses that Product, Data Ops and Research work from, and every AI finding is verified against source data before it drives a decision.</li>
+
+      <li>Step up wherever the team needs leadership. I've taken on engineering-manager and product responsibilities for data integration: setting priorities, running planning, unblocking the team across functions, and coaching engineers through 1:1s and career conversations.</li>
+      <li>Help build and grow the team: I interview data-engineering candidates, helped raise the bar on our interview process, and champion growth paths for high performers, including advocating their move to full-time roles.</li>
+      <li>Lead a cross-team data-quality program for credentialing data. I own state licenses, named owners for controlled-substance registrations and board certifications, and run weekly reviews across Scraper, Research, Data Ops and Product. The score rose from 85% to 92% in five weeks, with stale licenses down from about 100K to 82K and coverage gaps down from 151K to 142K. It is maintained at 92% through automated refresh and a detection-and-recovery loop for daily staleness and system regressions, and I'm now leading the push to 95%+.</li>
+      <li>Own 20+ engineering epics across ingestion, sanctions migration, license refresh, board actions, NPDB enrollment and data quality.</li>      <li>Champion AI-assisted engineering in data integration. I use Claude and Codex agents to analyse coverage and parity gaps across credentialing sources, explore designs for new platform components and debug production issues. I share the results as interactive analyses that Product, Data Ops and Research work from, and every AI finding is verified against source data before it drives a decision.</li>
       <li>Authored architecture designs and technical specs for provider data integrations, license and controlled-substance ingestion, and automated recovery.</li>
       <li>Set engineering standards for bulk data changes, release governance, source onboarding and operational runbooks.</li>
       <li>Own the platform roadmap and tech-debt register. Run sprint planning, backlog grooming and scoping with PMs.</li>
@@ -143,24 +154,14 @@
           <td>Co-developed a fuzzy matching engine to attribute provider sanctions to practitioners using name, address, and license matching. Critical for linking records lacking NPIs, improving attribution rate from 75% to 97%.</td>
         </tr>
         <tr>
-          <td>NCQA License Refresh Pipeline</td>
-          <td>Designer</td>
-          <td>Designed the automated license-refresh workflow behind a rolling 30-day cadence and owned state-license data quality.</td>
-        </tr>
-        <tr>
           <td>CAQH/NPDB Production Stabilisation</td>
           <td>Engineering Reviewer &amp; Release Approver</td>
           <td>Reviewed and approved pipeline-side fixes during a November 2026 cross-team stabilisation; 10 fixes reached production in six days.</td>
         </tr>
         <tr>
-          <td>AI-Built Data Gap Analyses</td>
-          <td>Lead Analyst</td>
-          <td>Used AI agents to build interactive analyses of license coverage against public and partner sources and of parity between core data systems. Shared them with Product, Data Ops and Research to target data-quality work.</td>
-        </tr>
-        <tr>
-          <td>Need Detection Design</td>
-          <td>Design Lead</td>
-          <td>Used agent-assisted flow design and whiteboarding to frame a new component that tracks every missing practitioner data point until it is resolved.</td>
+          <td>NCQA License Refresh Pipeline</td>
+          <td>Designer</td>
+          <td>Designed the automated license-refresh workflow behind a rolling 30-day cadence and owned state-license data quality.</td>
         </tr>
         <tr>
           <td>Data Quality &amp; Profiling Platform</td>
@@ -173,72 +174,15 @@
           <td>Centralised license-refresh tracking, replacing spreadsheets and manual checks, and trained users on the workflow.</td>
         </tr>
         <tr>
-          <td>NPPES Full-Record Ingestion</td>
-          <td>Author (tech spec)</td>
-          <td>Specified how to extend ingestion to practice locations, endpoints and deactivations.</td>
-        </tr>
-        <tr>
           <td>Three-Stage NPDB Enrollment Strategy</td>
           <td>Architect</td>
           <td>Designed staged NPDB enrollment and documented how the stages fit together.</td>
         </tr>
-        <tr>
-          <td>CAQH &amp; NPDB Tenant Routing</td>
-          <td>Implementing Engineer</td>
-          <td>Corrected tenant routing in production CAQH and NPDB ingestion, restoring existing-provider match checks during master data upserts.</td>
-        </tr>
-        <tr>
-          <td>Nurse License Attribution</td>
-          <td>Designer &amp; Engineer</td>
-          <td>Built BigQuery matching and a daily Airflow recovery workflow that use nursing-board IDs to recover missing provider matches across files and states while excluding ambiguous matches.</td>
-        </tr>
-        <tr>
-          <td>State License Ingestion Quality</td>
-          <td>Implementing Engineer</td>
-          <td>Traced a silent ingestion failure that dropped all 3,599 records in one file and shipped fixes that surface unmapped license types and keep controlled-substance registrations out of state-license exports.</td>
-        </tr>
-        <tr>
-          <td>DEA &amp; ABMS Credentialing Data</td>
-          <td>Implementing Engineer</td>
-          <td>Mapped 10 DEA registrant fields into production practitioner records and preserved names and degree details supplied by the American Board of Medical Specialties.</td>
-        </tr>
-        <tr>
-          <td>OFAC Data Privacy</td>
-          <td>Implementing Engineer</td>
-          <td>Shipped a sanctions ingestion change that removes Social Security numbers and raw payloads containing them before records reach downstream credentialing systems.</td>
-        </tr>
-        <tr>
-          <td>SCD Type 2 Utility</td>
-          <td>Designer &amp; Developer</td>
-          <td>Built a reusable SQL framework for Slowly Changing Dimensions (Type 2) using hash-based change tracking. Applied across sanctions datasets lacking primary keys, ensuring accurate historical tracking and auditability with isCurrent, startDate, and endDate logic.</td>
-        </tr>
-        <tr>
-          <td>NPPES to Provider API Transformation</td>
-          <td>Architect &amp; Engineer</td>
-          <td>Developed a fully parity-matched transformation layer in BigQuery SQL to convert flat NPPES source data into nested practitioner payloads for the provider data API for API ingestion. Coordinated with Platform team to validate schemas, manage chunked ingestion, and support 300+ column mappings.</td>
-        </tr>
-        <tr>
-          <td>Scraper Automation Layer DAG</td>
-          <td>Builder &amp; Coordinator</td>
-          <td>Created an orchestration DAG to automate ingestion of scraper outputs into validation pipelines. Integrated with license enrichment and matching layers to support license freshness. Worked closely with the Scraper team to finalize contracts and ensure reliable ingestion.</td>
-        </tr>
-        <tr>
-          <td>GitHub Actions Release Pipelines</td>
-          <td>DevOps Contributor</td>
-          <td>Implemented CI/CD workflows for Python package deployment to Google Artifact Registry with retry logic, version bumping, and concurrency controls. Segregated staging (release/stage-*) and production (release/main) workflows with semantic versioning and selective rebuilds.</td>
-        </tr>
-        <tr>
-          <td>CertifyOS API Mapping &amp; Integration</td>
-          <td>Technical Lead</td>
-          <td>Mapped multiple flat datasets (NPPES, sanctions, licenses) to deeply nested API schemas. Ensured complete schema validation, null handling, type coercion, and custom field logic for payload ingestion into the provider data API.</td>
-        </tr>
-        <tr>
-          <td>State Sanctions Dataflow Design</td>
-          <td>Dataflow Architect</td>
-          <td>Designed the DataFlow logic for ingesting state sanctions files using a config-driven approach with schema and transformation logic maintained in BQ config tables. Enabled scalable file parsing and publishing of standardized records into Pub/Sub for downstream credentialing systems.</td>
-        </tr>
       </tbody>
     </table>
+
+    <h4>Other delivery</h4>
+    <p>AI-built data gap analyses · Need-detection design · NPPES full-record ingestion · NPPES to provider API transformation · State sanctions dataflow · SCD Type 2 utility · Scraper automation layer · Release pipelines (GitHub Actions) · API mapping &amp; integration · Tenant routing, nurse-license attribution, state-license ingestion quality, DEA &amp; ABMS data, OFAC data privacy</p>
 
     <div class="section-divider"></div>
 
@@ -251,6 +195,10 @@
         </tr>
       </thead>
       <tbody>
+        <tr>
+          <td>Scale</td>
+          <td>4M+ NPI-attributed state-license records flowing through the platform</td>
+        </tr>
         <tr>
           <td>Provider attribution</td>
           <td>Improved from 75% to 97%.</td>
@@ -273,7 +221,7 @@
         </tr>
         <tr>
           <td>CAQH platform retry outcomes</td>
-          <td>Platform CAQH roster and PDQS retries fell 71%, from about 1,890 to 540 per day, in the first week. Retry success rose from 60% to 81%.</td>
+          <td>Platform CAQH roster and data-fetch retries fell 71%, from about 1,890 to 540 per day, in the first week. Retry success rose from 60% to 81%.</td>
         </tr>
         <tr>
           <td>Team scope</td>

@@ -28,11 +28,17 @@ Grow from leading a platform to owning team outcomes, hiring and technical direc
 
 ### Scope
 
+CertifyOS verifies clinicians' licenses, sanctions and professional history for health plans. My team builds the pipelines that collect and match that data.
+
 Lead data integration for a cross-functional team covering provider data credentialing, monitoring and management. I scope work for a core group of engineers and coordinate delivery with Platform, Scraper, Research and Data Refresh teams across state licenses, sanctions, NPPES, CAQH, NPDB and DEA/CDS.
 
 ### Leadership & Ownership
 
 - Led engineering review and approved pipeline releases during the November 2026 CAQH and NPDB stabilisation. Ran pipeline status calls, clarified which failures should retry and required change tracking for merged PRs. The cross-team effort put 10 fixes into production over six days.
+- Step up wherever the team needs leadership. I've taken on engineering-manager and product responsibilities for data integration: setting priorities, running planning, unblocking the team across functions, and coaching engineers through 1:1s and career conversations.
+- Help build and grow the team: I interview data-engineering candidates, helped raise the bar on our interview process, and champion growth paths for high performers, including advocating their move to full-time roles.
+- Lead a cross-team data-quality program for credentialing data. I own state licenses, named owners for controlled-substance registrations and board certifications, and run weekly reviews across Scraper, Research, Data Ops and Product. The score rose from 85% to 92% in five weeks, with stale licenses down from about 100K to 82K and coverage gaps down from 151K to 142K. It is maintained at 92% through automated refresh and a detection-and-recovery loop for daily staleness and system regressions, and I'm now leading the push to 95%+.
+- Own 20+ engineering epics across ingestion, sanctions migration, license refresh, board actions, NPDB enrollment and data quality.
 - Champion AI-assisted engineering in data integration. I use Claude and Codex agents to analyse coverage and parity gaps across credentialing sources, explore designs for new platform components and debug production issues. I share the results as interactive analyses that Product, Data Ops and Research work from, and every AI finding is verified against source data before it drives a decision.
 - Authored architecture designs and technical specs for provider data integrations, license and controlled-substance ingestion, and automated recovery.
 - Set engineering standards for bulk data changes, release governance, source onboarding and operational runbooks.
@@ -86,12 +92,13 @@ Lead data integration for a cross-functional team covering provider data credent
 
 | Area | Impact |
 | --- | --- |
+| Scale | 4M+ NPI-attributed state-license records flowing through the platform |
 | Provider attribution | Improved from 75% to 97%. |
 | License refresh | Replaced 500+ script-based processors with one config-driven pipeline. |
 | NCQA license freshness | Designed the automated license-refresh workflow behind a rolling 30-day cadence. |
 | Manual effort | Eliminated per-file manual scripts for monthly license refreshes. |
 | Code reuse | Extended config-driven ingestion across credentialing sources and built reusable SCD Type 2 history tracking for sanctions and Medicare opt-out data. |
-| CAQH platform retry outcomes | Platform CAQH roster and PDQS retries fell 71%, from about 1,890 to 540 per day, in the first week. Retry success rose from 60% to 81%. |
+| CAQH platform retry outcomes | Platform CAQH roster and data-fetch retries fell 71%, from about 1,890 to 540 per day, in the first week. Retry success rose from 60% to 81%. |
 | Team scope | Scoped work for a core group of engineers and mentored 6 engineers and 4 analysts. |
 
 ### Tech Stack
@@ -283,7 +290,7 @@ At Particle41, my first role post-college, I progressed from an individual contr
 
 ### Responsibilities & Growth
 
-* Transitioned from graduate hire to **lead developer and system designer** within 2.5 years  
+* Took on **lead-developer and system-design** responsibilities within 2.5 years  
 * Mentored peers and junior engineers, particularly during team transitions and onboarding  
 * Directly engaged with global clients (U.S. and EU), understanding requirements and delivering production-quality solutions  
 * Owned technical delivery across identity resolution, onboarding engines, analytics reporting, and full-stack UI projects
